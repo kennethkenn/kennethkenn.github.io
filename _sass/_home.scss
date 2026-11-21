@@ -44,7 +44,7 @@
   font-family: var(--font-display);
   max-width: 12.5ch;
   font-weight: 650;
-  font-size: clamp(2.8rem, 1.7rem + 4.9vw, 5.35rem);
+  font-size: clamp(2.8rem, calc(1.7rem + 4.9vw), 5.35rem);
   line-height: 1.02;
   letter-spacing: -0.042em;
   color: var(--ink);
@@ -53,7 +53,7 @@
 .hero-desc {
   max-width: 48ch;
   margin-top: clamp(1.5rem, 3vw, 2rem);
-  font-size: clamp(1.05rem, 1rem + 0.3vw, 1.2rem);
+  font-size: clamp(1.05rem, calc(1rem + 0.3vw), 1.2rem);
   line-height: 1.62;
   color: var(--ink-soft);
 }
@@ -173,7 +173,7 @@
 
 .work-row-title {
   font-family: var(--font-display);
-  font-size: clamp(1.2rem, 1rem + 0.8vw, 1.7rem);
+  font-size: clamp(1.2rem, calc(1rem + 0.8vw), 1.7rem);
   font-weight: 600;
   line-height: 1.1;
   letter-spacing: -0.028em;
@@ -262,7 +262,7 @@
 }
 
 .service-row h3 {
-  font-size: clamp(1.35rem, 1.1rem + 0.9vw, 1.9rem);
+  font-size: clamp(1.35rem, calc(1.1rem + 0.9vw), 1.9rem);
   letter-spacing: -0.03em;
 }
 
@@ -361,7 +361,7 @@
 
 .journal-title {
   font-family: var(--font-display);
-  font-size: clamp(1.02rem, 0.95rem + 0.35vw, 1.2rem);
+  font-size: clamp(1.02rem, calc(0.95rem + 0.35vw), 1.2rem);
   font-weight: 550;
   line-height: 1.25;
   letter-spacing: -0.018em;
@@ -442,7 +442,7 @@
 
 .about-band-copy .display {
   max-width: 18ch;
-  font-size: clamp(1.8rem, 1.35rem + 1.8vw, 2.8rem);
+  font-size: clamp(1.8rem, calc(1.35rem + 1.8vw), 2.8rem);
 }
 
 .about-band-copy p {
@@ -491,7 +491,7 @@
 }
 
 .engage-name h3 {
-  font-size: clamp(1.2rem, 1.05rem + 0.5vw, 1.45rem);
+  font-size: clamp(1.2rem, calc(1.05rem + 0.5vw), 1.45rem);
   letter-spacing: -0.025em;
 }
 
@@ -623,7 +623,7 @@
 
 .cta .display {
   max-width: 13ch;
-  font-size: clamp(2.5rem, 1.5rem + 4.6vw, 5rem);
+  font-size: clamp(2.5rem, calc(1.5rem + 4.6vw), 5rem);
 }
 
 .cta-lede {

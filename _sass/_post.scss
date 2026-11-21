@@ -55,7 +55,7 @@
 .post-title {
   max-width: 17ch;
   font-family: var(--font-display);
-  font-size: clamp(2rem, 1.35rem + 3.4vw, 4.2rem);
+  font-size: clamp(2rem, calc(1.35rem + 3.4vw), 4.2rem);
   font-weight: 650;
   line-height: 1.02;
   letter-spacing: -0.042em;
@@ -68,7 +68,7 @@
   max-width: 68ch;
   margin-top: clamp(2rem, 4vw, 3rem);
   margin-left: 0;
-  font-size: clamp(1.06rem, 1rem + 0.2vw, 1.14rem);
+  font-size: clamp(1.06rem, calc(1rem + 0.2vw), 1.14rem);
   line-height: 1.76;
   color: var(--ink-soft);
 }
@@ -79,14 +79,14 @@
 
 .post-body h2 {
   margin-top: 2.4em;
-  font-size: clamp(1.55rem, 1.3rem + 1vw, 2.1rem);
+  font-size: clamp(1.55rem, calc(1.3rem + 1vw), 2.1rem);
   line-height: 1.12;
   letter-spacing: -0.03em;
 }
 
 .post-body h3 {
   margin-top: 2em;
-  font-size: clamp(1.2rem, 1.08rem + 0.5vw, 1.45rem);
+  font-size: clamp(1.2rem, calc(1.08rem + 0.5vw), 1.45rem);
   letter-spacing: -0.02em;
 }
 
