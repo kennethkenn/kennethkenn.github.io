@@ -1,8 +1,8 @@
----
+﻿---
 layout: post
 title: "The Art of the Code Review: How to Give and Receive Feedback"
 date: 2025-08-03
-categories: [General, Soft Skills]
+categories: [general, soft skills]
 description: "Best practices for maintaining code quality without hurting feelings or slowing down the team."
 tags: [code-review, soft-skills, team-building, career, agile]
 ---

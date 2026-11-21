@@ -1,9 +1,10 @@
----
+﻿---
 layout: post
 title: "Linux System Calls: The Bridge Between User and Kernel Space"
 date: 2025-08-07
-categories: [Systems Programming, Linux]
+categories: [systems programming, linux]
 tags: [Linux, System Calls, Kernel, Low-Level]
+description: "How Linux system calls cross the user–kernel boundary: the syscall instruction, the kernel dispatch table, and the return path."
 ---
 
 Every time your program opens a file, allocates memory, or creates a thread, it's making a system call. System calls are the fundamental interface between user programs and the operating system kernel. Understanding them is essential for systems programming, debugging, and performance optimization.

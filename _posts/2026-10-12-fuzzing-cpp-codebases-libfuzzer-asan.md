@@ -1,9 +1,10 @@
----
+﻿---
 layout: post
 title: "Fuzzing C/C++ Codebases: Uncovering Memory Corruption with LibFuzzer and AddressSanitizer"
 date: 2026-10-12
-categories: [Security, Systems Programming]
+categories: [security, systems programming]
 tags: [C++, Security, Fuzzing, ASan, Linux, Low-Level]
+description: "Coverage-guided fuzzing with LLVM LibFuzzer and AddressSanitizer to uncover memory corruption and undefined behaviour in C/C++."
 ---
 
 Unit tests verify that code behaves correctly under expected inputs. But in C and C++, the most severe vulnerabilities-buffer overflows, use-after-free conditions, integer wraps, and out-of-bounds reads-hide in unexpected edge cases and malformed input payloads.

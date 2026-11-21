@@ -1,9 +1,10 @@
----
+﻿---
 layout: post
 title: "API Versioning Strategies That Actually Work"
 date: 2025-08-16
-categories: [Backend, API Design]
+categories: [backend, api design]
 tags: [API, Versioning, REST, Best Practices]
+description: "URI path, request header, and content-type negotiation strategies for versioning REST APIs without breaking existing clients."
 ---
 
 Breaking changes are inevitable. API versioning lets you evolve your API without breaking existing clients. Here are the strategies that work in production, plus how to decide when a new version is actually needed.

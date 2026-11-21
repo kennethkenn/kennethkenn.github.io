@@ -1,8 +1,9 @@
----
+﻿---
 layout: post
 title: "SQL Design Fundamentals: Tables, Keys, and Normalization"
 date: 2025-07-20 12:00:00 +0300
-categories: sql databases data-modeling
+categories: [sql, databases, data-modeling]
+description: "Database design fundamentals: tables, primary and foreign keys, and normalization through 3NF explained with concrete examples."
 ---
 
 Good database design is the foundation of reliable and scalable applications. Poor schema decisions made early often lead to data inconsistencies, complex queries, and performance issues later.

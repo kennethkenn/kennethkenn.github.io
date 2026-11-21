@@ -1,8 +1,8 @@
----
+﻿---
 layout: post
 title: "Dockerizing a Spring Boot Application"
 date: 2025-07-29
-categories: [DevOps, Java]
+categories: [devops, java]
 description: "A step-by-step tutorial on creating a production-ready Dockerfile for Spring Boot applications."
 tags: [docker, java, spring-boot, devops, containers]
 ---

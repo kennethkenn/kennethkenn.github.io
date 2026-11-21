@@ -1,8 +1,9 @@
----
+﻿---
 layout: post
 title: "Trade-offs in System Design: Speed, Memory, and Complexity"
 date: 2025-07-21 12:00:00 +0300
-categories: system-design software-architecture engineering
+categories: [system-design, software-architecture, engineering]
+description: "A framework for reasoning about speed, memory, and complexity trade-offs when making system design decisions at different scales."
 ---
 Every system design decision comes with trade-offs. Improving performance often increases memory usage. Reducing memory may introduce additional computation. Simplifying a system can limit flexibility, while adding features increases complexity.
 

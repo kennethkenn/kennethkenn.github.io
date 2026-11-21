@@ -1,9 +1,10 @@
----
+﻿---
 layout: post
 title: "Building a Custom Thread Pool in C++ from Scratch"
 date: 2025-08-04
-categories: [Backend, Systems Programming]
+categories: [backend, systems programming]
 tags: [C++, Concurrency, Thread Pool, Performance]
+description: "Building a production-quality thread pool from scratch in C++17 — task queue design, worker lifecycle, and graceful shutdown."
 ---
 
 A thread pool is one of the most fundamental concurrency patterns in systems programming. Instead of spawning a new thread for each task (expensive and wasteful), we maintain a pool of worker threads that process tasks from a shared queue. In this post, we'll build a production-quality thread pool from scratch in C++17.

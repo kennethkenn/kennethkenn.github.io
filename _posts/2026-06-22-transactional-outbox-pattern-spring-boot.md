@@ -1,9 +1,10 @@
----
+﻿---
 layout: post
 title: "Building Resilient Distributed Systems with the Transactional Outbox Pattern in Spring Boot"
 date: 2026-06-22
-categories: [Backend, Spring-Boot]
+categories: [backend, architecture, java]
 tags: [Spring Boot, Microservices, Kafka, PostgreSQL, Distributed Systems]
+description: "The transactional outbox pattern for reliable event publishing in Spring Boot — keeping database writes and Kafka events consistent."
 ---
 
 In distributed architectures, one of the most common failure modes occurs when updating a local relational database and publishing an event to a message broker like Apache Kafka or RabbitMQ.

@@ -1,9 +1,10 @@
----
+﻿---
 layout: post
 title: "Event-Driven Architecture with Spring Boot and Kafka"
 date: 2025-08-14
-categories: [Architecture, Backend]
+categories: [architecture, backend]
 tags: [Spring Boot, Kafka, Event-Driven, Microservices]
+description: "Designing event-driven systems with Spring Boot and Apache Kafka — producers, consumers, topic partitioning, and failure handling."
 ---
 
 Event-driven architecture decouples services by communicating through events instead of direct API calls. Here's how to implement it with Spring Boot and Kafka.

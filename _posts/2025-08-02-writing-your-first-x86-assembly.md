@@ -1,8 +1,8 @@
----
+﻿---
 layout: post
 title: "Writing Your First Line of x86 Assembly"
 date: 2025-08-02
-categories: [Systems, Assembly]
+categories: [systems, assembly]
 description: "A Hello World tutorial in Assembly that explains registers and system calls."
 tags: [assembly, x86, low-level, linux, syscalls]
 ---

@@ -1,9 +1,10 @@
----
+﻿---
 layout: post
 title: "Technical Interviews: What I Wish I Knew Earlier"
 date: 2025-08-20
-categories: [Career, Interviews]
+categories: [interviews, career]
 tags: [Interviews, Career, Coding, System Design]
+description: "Hard-won lessons from technical interviews: what interviewers actually evaluate, how to communicate under pressure, and what to study."
 ---
 
 After 50+ technical interviews (both sides of the table), here's what actually matters.

@@ -1,8 +1,8 @@
----
+﻿---
 layout: post
 title: "Securing REST APIs: JWTs and OAuth2 Explained"
 date: 2025-07-30
-categories: [Backend, Security]
+categories: [backend, security]
 description: "Understanding stateless authentication mechanisms for modern web applications."
 tags: [security, jwt, oauth2, rest-api, authentication]
 ---

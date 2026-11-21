@@ -1,9 +1,10 @@
----
+﻿---
 layout: post
 title: "Understanding ELF Binaries: Linux Executable Format"
 date: 2025-08-25
-categories: [Systems Programming, Linux]
+categories: [linux, low-level, systems]
 tags: [ELF, Binaries, Linux, Low-Level]
+description: "The ELF binary format explained: sections, segments, symbol tables, and how the dynamic linker resolves shared libraries at runtime."
 ---
 
 Every time you run a program on Linux, you're executing an ELF binary. Here's what's actually inside.

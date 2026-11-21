@@ -1,9 +1,10 @@
----
+﻿---
 layout: post
 title: "Understanding CPU Caches: Why Your Code is Slow"
 date: 2025-08-11
-categories: [Performance, Low-Level]
+categories: [performance, low-level]
 tags: [CPU, Caching, Performance, Optimization]
+description: "How L1/L2/L3 caches work, what causes cache misses, and how to write cache-friendly code that avoids hidden performance penalties."
 ---
 
 You've optimized your algorithm from O(n²) to O(n log n), but it's still slow. The culprit? CPU cache misses. Modern CPUs can execute billions of instructions per second, but memory access is the bottleneck. Understanding caches is the key to writing fast code.

@@ -1,8 +1,8 @@
----
+﻿---
 layout: post
 title: "State Management Showdown: Redux vs. Context API"
 date: 2025-07-25
-categories: [Frontend, React]
+categories: [frontend, react]
 description: "A deep dive into when to use React's built-in Context API versus a robust library like Redux, with code examples and performance considerations."
 tags: [react, redux, context-api, frontend, javascript]
 excerpt_separator: "<!--excerpt-->"

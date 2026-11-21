@@ -1,9 +1,10 @@
----
+﻿---
 layout: post
 title: "GitHub Actions for C++ Projects: CI/CD Pipeline"
 date: 2025-08-18
-categories: [DevOps, C++]
+categories: [devops, cpp]
 tags: [GitHub Actions, CI/CD, C++, Automation]
+description: "Setting up CI/CD for C++ projects with GitHub Actions: matrix builds, caching, CMake integration, and artifact publishing."
 ---
 
 Automate your C++ builds, tests, and releases with GitHub Actions. The key is to make the workflow **reproducible**, **fast**, and **consistent across platforms**.

@@ -1,9 +1,10 @@
----
+﻿---
 layout: post
 title: "Debugging Production Issues: A Systematic Approach"
 date: 2025-08-19
-categories: [Debugging, DevOps]
+categories: [debugging, backend]
 tags: [Debugging, Production, Troubleshooting]
+description: "A systematic, hypothesis-driven approach to diagnosing production incidents — from first alert to root cause and post-mortem."
 ---
 
 Production issues are stressful. Here's a systematic approach to debug them quickly without making things worse.

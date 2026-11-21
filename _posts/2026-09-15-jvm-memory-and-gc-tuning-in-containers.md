@@ -1,9 +1,10 @@
----
+﻿---
 layout: post
 title: "JVM Memory Footprint and Garbage Collection Tuning in Cloud-Native Containers"
 date: 2026-09-15
-categories: [Backend, Java]
+categories: [backend, java, performance]
 tags: [Java, JVM, Kubernetes, Docker, Performance]
+description: "JVM heap sizing, off-heap accounting, and GC tuning for Java microservices running inside Docker and Kubernetes containers."
 ---
 
 One of the most frustrating experiences in production Java deployments is watching a Kubernetes pod suddenly terminate with `ExitCode 137` (OOMKilled) even when your application logs show that heap usage never exceeded 50%.

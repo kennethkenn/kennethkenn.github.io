@@ -1,8 +1,8 @@
----
+﻿---
 layout: post
 title: "SCSS Architecture for Scalable Projects"
 date: 2025-07-27
-categories: [Frontend, CSS]
+categories: [frontend, css]
 description: "How to structure your SCSS using the 7-1 pattern to keep your styles maintainable, including the use of mixins and variables."
 tags: [scss, css, architecture, frontend, web-design]
 ---

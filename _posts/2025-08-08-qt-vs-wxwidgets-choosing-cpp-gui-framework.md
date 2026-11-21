@@ -1,9 +1,10 @@
----
+﻿---
 layout: post
 title: "Qt vs wxWidgets: Choosing the Right C++ GUI Framework"
 date: 2025-08-08
-categories: [Cross-Platform, GUI Development]
+categories: [cross-platform, gui development]
 tags: [Qt, wxWidgets, C++, Desktop Applications]
+description: "A side-by-side comparison of Qt and wxWidgets for C++ desktop GUI development, covering API style, licensing, and deployment."
 ---
 
 When building cross-platform desktop applications in C++, two frameworks dominate: Qt and wxWidgets. Both are mature, well-documented, and production-ready. But they have fundamentally different philosophies. Having used both extensively, I'll help you choose the right one for your project.

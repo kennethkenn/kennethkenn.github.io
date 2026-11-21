@@ -1,9 +1,10 @@
----
+﻿---
 layout: post
 title: "Debugging Memory Leaks with Valgrind and AddressSanitizer"
 date: 2025-08-12
-categories: [Debugging, C++]
+categories: [debugging, c++]
 tags: [Valgrind, AddressSanitizer, Memory Leaks, Debugging]
+description: "Finding and fixing memory leaks and corruption in C/C++ programs using Valgrind's memcheck and AddressSanitizer."
 ---
 
 Memory leaks are silent killers. Your program runs fine in development, then crashes in production after running for days. Here's how to catch them early with Valgrind and AddressSanitizer.

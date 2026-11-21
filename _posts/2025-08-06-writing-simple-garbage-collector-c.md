@@ -1,9 +1,10 @@
----
+﻿---
 layout: post
 title: "Writing a Simple Garbage Collector in C"
 date: 2025-08-06
-categories: [Systems Programming, Low-Level]
+categories: [systems programming, low-level]
 tags: [C, Memory Management, Garbage Collection, Algorithms]
+description: "Implementing a mark-and-sweep garbage collector in C from scratch, covering allocation, the root set, and the sweep phase."
 ---
 
 Garbage collection is often seen as "magic" that happens in high-level languages like Java, Python, or JavaScript. But at its core, it's just an algorithm for automatic memory management. In this post, we'll implement a mark-and-sweep garbage collector in C from scratch.

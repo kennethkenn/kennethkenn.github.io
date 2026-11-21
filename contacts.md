@@ -7,20 +7,29 @@ description: Start a project with Kenneth Buchunju. Share what you're building a
 <section class="contact-section">
   <header class="page-hero">
     <div class="container page-hero-inner">
-      <span class="section-plate">Contact / Start a project</span>
-      <h1 class="display">Tell me what<br>you're building.</h1>
-      <p class="hero-tagline">A rough idea is enough. Send a short note about the product, the timeline, and where you're stuck - I'll reply within two working days.</p>
-      <div class="page-hero-meta">
-        <span>Available for projects</span>
-        <span>Replies within 48 hours</span>
-        <span>Remote / worldwide</span>
+      <div class="page-hero-main">
+        <h1 class="display">Tell me what you're building.</h1>
+        <p class="hero-tagline">A rough idea is enough. Send a short note about the product, the timeline, and where you're stuck. I'll reply within two working days.</p>
+        <dl class="page-hero-meta">
+          <div>
+            <dt>Availability</dt>
+            <dd>Open for projects</dd>
+          </div>
+          <div>
+            <dt>Reply</dt>
+            <dd>Within 48 hours</dd>
+          </div>
+          <div>
+            <dt>Location</dt>
+            <dd>Remote, worldwide</dd>
+          </div>
+        </dl>
       </div>
     </div>
   </header>
 
   <div class="container contact-layout">
-    <aside class="contact-aside" data-reveal>
-      <span class="section-plate">Direct line</span>
+    <aside class="contact-aside">
       <a class="contact-email" href="mailto:{{ site.email }}">{{ site.email }}</a>
       <button type="button" class="copy-email" data-copy-email data-email="{{ site.email }}">
         <span data-copy-label>Copy address</span>
@@ -44,7 +53,7 @@ description: Start a project with Kenneth Buchunju. Share what you're building a
         </li>
         <li>
           <a href="{{ '/feed.xml' | relative_url }}">
-            RSS feed <span aria-hidden="true">→</span>
+            RSS feed
           </a>
         </li>
       </ul>
@@ -61,12 +70,7 @@ description: Start a project with Kenneth Buchunju. Share what you're building a
       <p class="contact-note">Nothing here is a commitment. The first call is a chance to compare notes and decide whether I'm the right fit.</p>
     </aside>
 
-    <div class="contact-form-container" data-reveal>
-      <div class="form-head">
-        <span class="section-plate">Project brief</span>
-        <span class="form-ref">Reply within 48h</span>
-      </div>
-
+    <div class="contact-form-container">
       <form action="https://formspree.io/f/mbdlnwzw" method="POST">
         <div class="form-grid">
           <div class="form-group">

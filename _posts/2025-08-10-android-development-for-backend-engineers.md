@@ -1,9 +1,10 @@
----
+﻿---
 layout: post
 title: "Android Development for Backend Engineers"
 date: 2025-08-10
-categories: [Mobile, Android]
+categories: [mobile, android]
 tags: [Android, Kotlin, Java, Mobile Development]
+description: "Android development through a backend engineer's lens — Activity lifecycle, Jetpack components, and async patterns mapped to server-side concepts."
 ---
 
 As a backend engineer comfortable with Java and Spring Boot, Android development feels both familiar and alien. The language is the same, but the paradigms are different. Here's what I wish I knew when I started.

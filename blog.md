@@ -1,19 +1,29 @@
 ---
 layout: default
-title: Blog
+title: Journal
 description: Notes on systems, backend architecture, performance, and the craft of building software.
 ---
 
 <section class="blog-section">
   <header class="page-hero">
     <div class="container page-hero-inner">
-      <span class="section-plate">Journal / Writing</span>
-      <h1 class="display">Notes on building<br>software that lasts.</h1>
-      <p class="hero-tagline">Essays on systems, backend architecture, performance, and the craft of writing code people can maintain. Written while the work is fresh.</p>
-      <div class="page-hero-meta">
-        <span>{{ site.posts.size }} entries</span>
-        <span>Systems · Backend · Craft</span>
-        <span>New notes most weeks</span>
+      <div class="page-hero-main">
+        <h1 class="display">Notes on building software that lasts.</h1>
+        <p class="hero-tagline">Essays on systems, backend architecture, performance, and the craft of writing code people can maintain. Written while the work is fresh.</p>
+        <dl class="page-hero-meta">
+          <div>
+            <dt>Entries</dt>
+            <dd>{{ site.posts.size }} and counting</dd>
+          </div>
+          <div>
+            <dt>Range</dt>
+            <dd>Systems, backend, craft</dd>
+          </div>
+          <div>
+            <dt>Cadence</dt>
+            <dd>New notes most weeks</dd>
+          </div>
+        </dl>
       </div>
     </div>
   </header>
@@ -44,7 +54,7 @@ description: Notes on systems, backend architecture, performance, and the craft 
         {%- endfor -%}
         {%- assign words = post.content | number_of_words -%}
         {%- assign mins = words | divided_by: 220 | plus: 1 -%}
-        <article class="blog-card" data-topics="{{ post_topics | escape }}" data-reveal style="--i:0">
+        <article class="blog-card" data-topics="{{ post_topics | escape }}">
           <a href="{{ post.url | relative_url }}" class="stretched-link" aria-label="{{ post.title }}"></a>
           <div class="blog-card-content">
             <div class="post-meta">
@@ -72,7 +82,7 @@ description: Notes on systems, backend architecture, performance, and the craft 
               {% endif %}
             </div>
             <span class="blog-read">{{ mins }} min read</span>
-            <span class="read-more-link">Read <span aria-hidden="true">→</span></span>
+            <span class="read-more-link">Read entry</span>
           </div>
         </article>
       {% else %}

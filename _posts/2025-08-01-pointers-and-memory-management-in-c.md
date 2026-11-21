@@ -1,8 +1,8 @@
----
+﻿---
 layout: post
 title: "Understanding Pointers and Memory Management in C"
 date: 2025-08-01
-categories: [Systems, C]
+categories: [systems, c]
 description: "Demystifying the stack, the heap, and why segmentation faults happen."
 tags: [c, pointers, memory-management, programming, manual-memory]
 ---

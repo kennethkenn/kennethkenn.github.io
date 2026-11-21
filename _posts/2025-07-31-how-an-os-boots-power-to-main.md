@@ -1,8 +1,8 @@
----
+﻿---
 layout: post
 title: "From Power On to Main(): How an OS Boots"
 date: 2025-07-31
-categories: [Systems, OS]
+categories: [systems, os]
 description: "A journey from the moment you press the power button to the first line of C code in your kernel."
 tags: [operating-systems, bootloader, c, assembly, kernel]
 ---

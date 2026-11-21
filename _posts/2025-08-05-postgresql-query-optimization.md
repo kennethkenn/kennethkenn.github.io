@@ -1,9 +1,10 @@
----
+﻿---
 layout: post
 title: "PostgreSQL Query Optimization: From EXPLAIN to Indexes"
 date: 2025-08-05
-categories: [Backend, Database]
+categories: [backend, database]
 tags: [PostgreSQL, SQL, Performance, Optimization]
+description: "Practical PostgreSQL query tuning: reading EXPLAIN ANALYZE output, choosing indexes, and eliminating slow sequential scans."
 ---
 
 Slow queries are the silent killer of application performance. A query that takes 2 seconds instead of 20ms can bring your entire system to its knees under load. In this comprehensive guide, we'll master PostgreSQL query optimization using `EXPLAIN`, indexes, and query rewriting techniques.

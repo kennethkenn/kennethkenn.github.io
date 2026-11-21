@@ -1,9 +1,10 @@
----
+﻿---
 layout: post
 title: "Understanding eBPF: Kernel Tracing and Observability Without Kernel Modules"
 date: 2026-08-20
-categories: [Systems Programming, Linux]
+categories: [linux, systems programming, performance]
 tags: [Linux, eBPF, Kernel, Observability, Systems]
+description: "eBPF programs, maps, and the verifier explained — plus practical kernel tracing and observability without loading kernel modules."
 ---
 
 Historically, modifying or observing Linux kernel behavior meant writing out-of-tree Kernel Modules (`.ko` files). One null-pointer dereference in a kernel module would instantly trigger a kernel panic and crash the entire machine.

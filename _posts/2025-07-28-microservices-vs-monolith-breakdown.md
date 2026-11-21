@@ -1,8 +1,8 @@
----
+﻿---
 layout: post
 title: "Microservices vs. Monolith: When to Break It Apart"
 date: 2025-07-28
-categories: [Backend, Architecture]
+categories: [backend, architecture]
 description: "A pragmatic guide on choosing between monolithic and microservice architectures, using real-world project examples."
 tags: [microservices, monolith, java, spring-boot, system-design]
 ---

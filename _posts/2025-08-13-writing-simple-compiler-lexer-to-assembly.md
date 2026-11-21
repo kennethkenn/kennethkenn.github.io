@@ -1,9 +1,10 @@
----
+﻿---
 layout: post
 title: "Writing a Simple Compiler: Lexer to Assembly"
 date: 2025-08-13
-categories: [Compilers, Low-Level]
+categories: [compilers, low-level]
 tags: [Compilers, Lexer, Parser, Assembly, C]
+description: "Building a minimal compiler from scratch: lexer, recursive-descent parser, and simple code generation to x86 assembly."
 ---
 
 Compilers seem like magic, but they're just programs that transform text. Let's build a tiny compiler that turns simple math expressions into x86 assembly.

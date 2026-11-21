@@ -1,9 +1,10 @@
----
+﻿---
 layout: post
 title: "CMake Best Practices for Modern C++ Projects"
 date: 2025-08-17
-categories: [C++, Build Systems]
+categories: [build systems, cpp]
 tags: [CMake, C++, Build Tools]
+description: "Modern CMake in practice: target-based build definitions, interface properties, and packaging for reusable C++ libraries."
 ---
 
 CMake is the de facto build system for C++ projects. The biggest shift in "modern CMake" is to think in terms of targets and their properties, not global variables. This makes your builds more predictable, easier to reuse, and safer across platforms.

@@ -1,8 +1,9 @@
----
+﻿---
 layout: post
 title: "Writing Clean and Maintainable C++: Best Practices That Matter"
 date: 2025-07-19 12:00:00 +0300
-categories: cpp software-engineering best-practices
+categories: [cpp, software-engineering, best-practices]
+description: "Practical C++ style guidelines for naming, structure, and resource management that keep codebases readable long after the original author has left."
 ---
 Clean and maintainable C++ is not about clever tricks or advanced language features. It is about discipline, clarity, and using the language as it was intended. This post focuses on best practices that have a measurable impact on long-term code quality.
 

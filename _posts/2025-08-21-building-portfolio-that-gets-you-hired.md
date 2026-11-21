@@ -1,9 +1,10 @@
----
+﻿---
 layout: post
 title: "Building a Portfolio That Gets You Hired"
 date: 2025-08-21
-categories: [Career, Portfolio]
+categories: [career, portfolio]
 tags: [Portfolio, Career, Projects, Personal Branding]
+description: "What actually works in a developer portfolio — project selection, presentation, and the mistakes that make recruiters skip your profile."
 ---
 
 Your portfolio is your technical resume. Here's how to build one that stands out.

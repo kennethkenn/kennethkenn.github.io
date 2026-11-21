@@ -1,8 +1,9 @@
----
+﻿---
 layout: post
 title: "Comparing Flask vs Spring Boot for Small-to-Medium Applications"
 date: 2025-07-17 12:00:00 +0300
-categories: backend web-development flask spring-boot
+categories: [backend, web-development, flask, spring-boot]
+description: "A practical comparison of Flask and Spring Boot for small-to-medium projects, covering development speed, structure, and deployment trade-offs."
 ---
 
 When building small-to-medium web applications, choosing the right backend framework has a significant impact on development speed, maintainability, and scalability. Two popular choices are **Flask**, a lightweight Python framework, and **Spring Boot**, a production-grade Java framework.

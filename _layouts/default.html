@@ -14,7 +14,9 @@
     {% include footer.html %}
     <script src="{{ '/assets/js/dark-mode.js' | relative_url }}"></script>
     <script src="{{ '/assets/js/main.js' | relative_url }}"></script>
+    {%- if page.url contains '/contacts' -%}
     <script src="{{ '/assets/js/form-handler.js' | relative_url }}"></script>
+    {%- endif -%}
 </body>
 
 </html>

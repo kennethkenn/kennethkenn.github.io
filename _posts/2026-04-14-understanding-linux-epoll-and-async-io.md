@@ -1,9 +1,10 @@
----
+﻿---
 layout: post
 title: "Understanding Linux epoll: Event-Driven I/O Under the Hood"
 date: 2026-04-14
-categories: [Systems Programming, Linux]
+categories: [systems programming, linux]
 tags: [Linux, epoll, Networking, C, Concurrency]
+description: "How Linux epoll works under the hood: event notification internals, edge vs level triggering, and building a non-blocking TCP server."
 ---
 
 High-concurrency servers like Nginx, Redis, and Node.js owe their throughput to a fundamental kernel abstraction: `epoll`. Instead of dedicating one OS thread per connection, `epoll` enables a single thread to monitor hundreds of thousands of sockets efficiently.

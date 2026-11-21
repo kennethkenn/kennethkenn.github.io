@@ -5,17 +5,12 @@
                 width="675" height="1049" aria-hidden="true">
             <span class="logo-type">
                 <span class="logo-text">The Mint Coder</span>
-                <span class="logo-meta">Product engineer</span>
+                <span class="logo-meta">Engineer &amp; designer</span>
             </span>
         </a>
 
         <nav class="nav-menu" id="nav-menu" aria-label="Main navigation">
             <ul>
-                <li>
-                    <a href="{{ '/#services' | relative_url }}" class="nav-link">
-                        <span class="nav-label">Services</span>
-                    </a>
-                </li>
                 <li>
                     <a href="{{ '/projects' | relative_url }}" class="nav-link"
                         {% if page.url contains "/projects" %}aria-current="page"{% endif %}>
@@ -23,15 +18,20 @@
                     </a>
                 </li>
                 <li>
-                    <a href="{{ '/about' | relative_url }}" class="nav-link"
-                        {% if page.url contains "/about" %}aria-current="page"{% endif %}>
-                        <span class="nav-label">About</span>
+                    <a href="{{ '/#services' | relative_url }}" class="nav-link">
+                        <span class="nav-label">Services</span>
                     </a>
                 </li>
                 <li>
                     <a href="{{ '/blog' | relative_url }}" class="nav-link"
                         {% if page.url contains "/blog" or page.collection == "posts" %}aria-current="page"{% endif %}>
                         <span class="nav-label">Journal</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="{{ '/about' | relative_url }}" class="nav-link"
+                        {% if page.url contains "/about" %}aria-current="page"{% endif %}>
+                        <span class="nav-label">About</span>
                     </a>
                 </li>
                 <li>
@@ -44,9 +44,7 @@
         </nav>
 
         <div class="header-actions">
-            <a href="{{ '/contacts' | relative_url }}" class="header-cta">
-                Start a project <span aria-hidden="true">→</span>
-            </a>
+            <a href="{{ '/contacts' | relative_url }}" class="header-cta">Start a project</a>
             <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-menu">
                 <span class="hamburger"></span>
             </button>

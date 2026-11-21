@@ -1,8 +1,9 @@
----
+﻿---
 layout: post
 title: "How to Structure Side Projects So They Don’t Die Halfway"
 date: 2025-07-22 12:00:00 +0300
-categories: productivity side-projects software-engineering
+categories: [productivity, side-projects, software-engineering]
+description: "How to scope, structure, and schedule side projects so they reach completion instead of stalling after the initial burst of enthusiasm."
 ---
 Most developers have a folder full of abandoned side projects. The problem is rarely lack of motivation or skill-it is usually poor structure, unrealistic scope, or unclear goals.
 

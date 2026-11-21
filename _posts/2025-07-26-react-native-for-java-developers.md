@@ -1,8 +1,8 @@
----
+﻿---
 layout: post
 title: "Building Your First React Native App: A Java Developer's Perspective"
 date: 2025-07-26
-categories: [Mobile, React Native]
+categories: [mobile, react native]
 description: "Transitioning from strict Java/Kotlin Android development to the JavaScript-based React Native interaction. Lessons learned and pitfalls to avoid."
 tags: [react-native, java, android, mobile-dev, javascript]
 ---

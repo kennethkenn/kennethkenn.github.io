@@ -1,9 +1,10 @@
----
+﻿---
 layout: post
 title: "Zero-Copy Networking: High-Throughput Data Transfer with sendfile and io_uring"
 date: 2026-05-18
-categories: [Systems Programming, Performance]
+categories: [systems programming, linux, performance]
 tags: [Linux, Zero-Copy, io_uring, Performance, C++]
+description: "Eliminating redundant data copies in high-throughput servers using sendfile and io_uring for near line-rate network performance."
 ---
 
 When serving gigabytes of static media or streaming high-rate data streams across the network, the traditional `read()` followed by `write()` pipeline becomes severely memory-bandwidth bound. Every byte travels between disk, kernel page cache, user-space application buffers, and socket buffers before finally hitting the network card.

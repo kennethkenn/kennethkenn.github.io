@@ -1,9 +1,10 @@
----
+﻿---
 layout: post
 title: "Learning New Technologies: My Framework"
 date: 2025-08-22
-categories: [Career, Learning]
+categories: [learning, programming]
 tags: [Learning, Career Development, Skills]
+description: "A repeatable, deliberate framework for picking up new languages and stacks quickly without losing depth or wasting time on tutorials."
 ---
 
 I've learned Qt, Kotlin, TypeScript, and Kafka in the past year. Here's my systematic approach.

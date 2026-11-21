@@ -1,8 +1,9 @@
----
+﻿---
 layout: post
 title: "When to Use Frameworks-and When Not To"
 date: 2025-07-24 12:00:00 +0300
-categories: software-development frameworks programming
+categories: [software-development, frameworks, programming]
+description: "A decision framework for evaluating whether a third-party framework will accelerate or constrain a project over its full lifetime."
 ---
 Frameworks are powerful tools that provide structure, reusable components, and built-in solutions for common problems. They can speed up development and enforce best practices.
 

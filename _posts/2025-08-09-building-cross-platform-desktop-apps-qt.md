@@ -1,9 +1,10 @@
----
+﻿---
 layout: post
 title: "Building Cross-Platform Desktop Apps with Qt: Lessons Learned"
 date: 2025-08-09
-categories: [Cross-Platform, Qt]
+categories: [cross-platform, qt]
 tags: [Qt, C++, Desktop, Cross-Platform]
+description: "Building and deploying cross-platform desktop applications with Qt: project setup, widgets, signals and slots, and packaging."
 ---
 
 After shipping Qt applications on Windows, macOS, and Linux for the past three years, I've learned that "write once, run anywhere" is more nuanced than it sounds. Here are the practical lessons that will save you weeks of debugging.

@@ -1,8 +1,9 @@
----
+﻿---
 layout: post
 title: "How Version Control Actually Works: A Practical Git Deep Dive"
 date: 2025-07-18 12:00:00 +0300
-categories: git version-control software-engineering
+categories: [git, version-control, software-engineering]
+description: "A deep dive into Git internals: how objects, refs, and commits are stored on disk and what really happens on every git command."
 ---
 
 Most developers use Git daily, yet many treat it as a collection of memorized commands rather than a system they truly understand. This often leads to confusion when things go wrong-merge conflicts, detached HEAD states, or lost commits.

@@ -1,9 +1,10 @@
----
+﻿---
 layout: post
 title: "Reverse Engineering Android Apps: A Beginner's Guide"
 date: 2025-08-23
-categories: [Security, Android]
+categories: [security, android]
 tags: [Reverse Engineering, Android, APK, Security]
+description: "Reverse engineering Android APKs with apktool and jadx — decoding resources, reading smali, and understanding app structure."
 ---
 
 Ever wondered how an Android app works under the hood? Here's how to peek inside, safely and legally, without bricking your device.

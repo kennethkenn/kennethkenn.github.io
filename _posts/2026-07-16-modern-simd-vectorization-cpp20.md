@@ -1,9 +1,10 @@
----
+﻿---
 layout: post
 title: "Modern SIMD Vectorization in C++: From Auto-Vectorization to AVX2 Intrinsics"
 date: 2026-07-16
-categories: [Performance, C++]
+categories: [cpp, performance, systems programming]
 tags: [C++, SIMD, Performance, AVX2, Low-Level]
+description: "SIMD vectorization in modern C++: enabling auto-vectorization and writing AVX2 intrinsics for arithmetic-heavy workloads."
 ---
 
 Standard scalar processor instructions process one piece of data at a time (Single Instruction, Single Data - SISD). When crunching floating-point mathematics, audio signals, or matrix multiplications, modern x86 and ARM processors provide vector execution units capable of processing 4, 8, or 16 numbers in a single clock cycle through **SIMD** (Single Instruction, Multiple Data).

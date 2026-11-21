@@ -1,9 +1,10 @@
----
+﻿---
 layout: post
 title: "Database Connection Pooling: HikariCP Deep Dive"
 date: 2025-08-15
-categories: [Backend, Database]
+categories: [backend, database]
 tags: [HikariCP, Connection Pooling, Performance, Spring Boot]
+description: "How HikariCP manages database connections in Spring Boot, with tuning parameters for pool size, timeout, and leak detection."
 ---
 
 Creating database connections is expensive (~50-100ms each). Connection pooling reuses connections, dramatically improving performance. HikariCP is the fastest, most reliable pool available.

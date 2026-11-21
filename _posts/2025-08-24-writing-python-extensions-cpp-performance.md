@@ -1,9 +1,10 @@
----
+﻿---
 layout: post
 title: "Writing Python Extensions in C++ for Performance"
 date: 2025-08-24
-categories: [Python, C++, Performance]
+categories: [cpp, python, performance]
 tags: [Python, C++, pybind11, Performance]
+description: "Writing C++ extension modules for Python using the C API and pybind11 to accelerate performance-critical code paths."
 ---
 
 Python is slow. C++ is fast. Combine them for the best of both worlds.

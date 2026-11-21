@@ -560,7 +560,6 @@
 
     hero.addEventListener('pointermove', onPointerMove);
     hero.addEventListener('pointerleave', onPointerLeave);
-    window.addEventListener('resize', resize, { passive: true });
     window.addEventListener('themechange', function () {
       readColors();
       draw(performance.now());
