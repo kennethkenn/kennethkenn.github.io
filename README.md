@@ -70,7 +70,8 @@ kennethkenn.github.io/
 │   ├── _chrome.scss      # Mobile tabs, desktop rail, page heroes, footer
 │   ├── _home.scss        # Hero, work records, services, process, engagements, FAQ, CTA
 │   ├── _pages.scss       # Work archive, journal, about, contact, 404
-│   └── _post.scss        # Article typography and code blocks
+│   ├── _post.scss        # Article typography and code blocks
+│   └── _desktop.scss     # Larger desktop reading scale and label legibility
 ├── _data/
 │   ├── projects.yml
 │   └── blog_topics.yml

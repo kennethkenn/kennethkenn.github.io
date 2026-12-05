@@ -1,0 +1,166 @@
+// ==========================================================================
+// Desktop typography
+// The rail gives wide screens more room, so the reading scale gets a little
+// larger instead of only wider. Display type comes down a step to keep the
+// interface labels, body copy, and headings in the same visual family.
+// ==========================================================================
+
+@media (min-width: 1024px) {
+  html {
+    font-size: 106.25%; // 17px base
+  }
+
+  // ------------------------------------------------------------------------
+  // Headings and display type
+  // ------------------------------------------------------------------------
+  .display {
+    font-size: clamp(1.7rem, calc(1.15rem + 2.2vw), 2.45rem);
+    letter-spacing: -0.04em;
+  }
+
+  .page-hero .display {
+    font-size: clamp(2.15rem, calc(1.55rem + 2vw), 3.05rem);
+  }
+
+  .hero-title {
+    max-width: 18ch;
+    font-size: clamp(2.15rem, calc(1.15rem + 3.7vw), 3.5rem);
+    letter-spacing: -0.045em;
+  }
+
+  .cta .display {
+    font-size: clamp(2rem, calc(1.3rem + 3vw), 3.05rem);
+  }
+
+  .post-title {
+    font-size: clamp(1.9rem, calc(1.35rem + 2.2vw), 2.85rem);
+  }
+
+  // ------------------------------------------------------------------------
+  // Labels, metadata, and navigation
+  // ------------------------------------------------------------------------
+  .logo-text,
+  .nav-link,
+  .header-cta,
+  .btn,
+  .btn-secondary,
+  .btn-submit,
+  .link-arrow,
+  .skip-to-main,
+  .filter-chip,
+  .contact-links a,
+  .footer-logo span {
+    font-size: 0.72rem;
+  }
+
+  .logo-meta,
+  .meta,
+  .hero-prompt,
+  .hero-status,
+  .hero-facts dt,
+  .page-hero-meta dt,
+  .rail-meta,
+  .nav-link::before,
+  .dark-mode-toggle::after,
+  .footer-heading,
+  .footer-cta,
+  .footer-bottom,
+  .search-label,
+  .archive-status,
+  .filter-status,
+  .post-meta,
+  .card-link,
+  .bio-signature,
+  .copy-email,
+  .contact-prep h3,
+  .form-group label,
+  .form-status,
+  .post-topline,
+  .post-body figcaption,
+  .post-body th {
+    font-size: 0.68rem;
+  }
+
+  .tech-badge,
+  .tech-pill,
+  .work-row-stack,
+  .engage-tag,
+  .engage-row--head,
+  .category-badge,
+  .blog-card-footer,
+  .bio-image figcaption,
+  .now-card > span,
+  .form-ref,
+  .cta-note,
+  .code-block::before,
+  .code-copy {
+    font-size: 0.66rem;
+  }
+
+  .hero-facts dd,
+  .page-hero-meta dd,
+  .cta-email {
+    font-size: 0.8rem;
+  }
+
+  // ------------------------------------------------------------------------
+  // Reading copy
+  // ------------------------------------------------------------------------
+  .hero-desc,
+  .cta-lede,
+  .bio-content p {
+    font-size: 1.02rem;
+  }
+
+  .section-lede,
+  .hero-tagline,
+  .about-band-copy p {
+    font-size: 1rem;
+  }
+
+  .post-body {
+    font-size: 1.05rem;
+    line-height: 1.74;
+  }
+
+  .faq-intro > p {
+    font-size: 0.96rem;
+  }
+
+  .faq-item p,
+  .skills-header > p {
+    font-size: 0.94rem;
+  }
+
+  .work-row-outcome,
+  .project-content > p,
+  .post-excerpt,
+  .archive-note,
+  .engage-for,
+  .principle p,
+  .now-card p,
+  .contact-prep li,
+  .contact-note,
+  .post-body blockquote {
+    font-size: 0.92rem;
+  }
+
+  .service-list li,
+  .step p,
+  .footer-brand p,
+  .footer-nav a,
+  .footer-links a {
+    font-size: 0.9rem;
+  }
+
+  .engage-list li,
+  .not-found-text {
+    font-size: 0.86rem;
+  }
+
+  .post-body table,
+  .post-body pre,
+  .code-block pre {
+    font-size: 0.82rem;
+  }
+}
