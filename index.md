@@ -25,12 +25,27 @@ description: Kenneth Buchunju - independent full-stack engineer and designer bui
 
         <div class="hero-actions">
           <a href="{{ '/contacts' | relative_url }}" class="btn btn-primary">
-            <span>Start a project</span><span class="btn-ico" aria-hidden="true">→</span>
+            <span>Start a project</span><span class="btn-ico" aria-hidden="true">{% include icons.html name="arrow" %}</span>
           </a>
           <a href="{{ '/projects' | relative_url }}" class="btn btn-ghost">
-            <span>See selected work</span><span class="btn-ghost-arrow" aria-hidden="true">→</span>
+            <span>See selected work</span><span class="btn-ghost-arrow" aria-hidden="true">{% include icons.html name="chevron" %}</span>
           </a>
         </div>
+      </div>
+
+      <div class="hero-illustration" aria-hidden="true">
+        <svg viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <pattern id="hero-grid" width="20" height="20" patternUnits="userSpaceOnUse">
+              <path d="M 20 0 L 0 0 0 20" fill="none" stroke="currentColor" stroke-width="0.5" opacity="0.35"/>
+            </pattern>
+          </defs>
+          <rect width="240" height="240" fill="url(#hero-grid)"/>
+          <circle cx="120" cy="120" r="72" fill="none" stroke="var(--accent)" stroke-width="1.2" opacity="0.6"/>
+          <circle cx="120" cy="120" r="40" fill="none" stroke="var(--accent)" stroke-width="1" opacity="0.4"/>
+          <path d="M 48 120 L 192 120 M 120 48 L 120 192" stroke="var(--accent)" stroke-width="0.8" opacity="0.5"/>
+          <rect x="104" y="104" width="32" height="32" fill="var(--accent)" opacity="0.15" stroke="var(--accent)" stroke-width="1"/>
+        </svg>
       </div>
 
       <dl class="hero-facts">

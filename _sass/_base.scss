@@ -96,6 +96,8 @@ body {
   overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  font-feature-settings: 'liga' 1, 'calt' 1, 'kern' 1;
 }
 
 main {
@@ -125,6 +127,7 @@ h6 {
 
 p {
   margin: 0;
+  text-wrap: pretty;
 }
 
 ul,
@@ -436,3 +439,5 @@ h2.display::before {
     padding-top: 0;
   }
 }
+
+.icon { width: 1em; height: 1em; display: inline-block; vertical-align: -0.125em; flex: 0 0 auto; }

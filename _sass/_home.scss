@@ -84,8 +84,27 @@
   margin-top: 1.5rem;
 }
 
-.hero-actions .btn {
-  width: 100%;
+.hero-illustration {
+  display: none;
+}
+
+@media (min-width: 1280px) {
+  .hero-illustration {
+    display: block;
+    position: absolute;
+    right: clamp(2rem, 6vw, 5rem);
+    top: 50%;
+    transform: translateY(-50%);
+    width: 240px;
+    height: 240px;
+    color: var(--line-strong);
+    pointer-events: none;
+  }
+
+  .hero {
+    position: relative;
+    overflow: hidden;
+  }
 }
 
 .hero-facts {
