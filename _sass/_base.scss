@@ -441,3 +441,6 @@ h2.display::before {
 }
 
 .icon { width: 1em; height: 1em; display: inline-block; vertical-align: -0.125em; flex: 0 0 auto; }
+
+.nav-link .icon { margin-right: 0.45rem; }
+.header-cta .icon, .btn .icon { margin-left: 0.35rem; }
