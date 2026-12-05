@@ -2,21 +2,26 @@
     <div class="container footer-top">
         <div class="footer-brand">
             <a href="{{ '/' | relative_url }}" class="footer-logo">
-                <img src="{{ '/assets/images/profile-mark.png' | relative_url }}" alt="" width="675" height="1049"
-                    loading="lazy" aria-hidden="true">
+                {% include mark.html %}
                 <span>The Mint Coder</span>
             </a>
-            <p>Independent product engineering and design. Fast, reliable web applications, built to launch and easy to keep.</p>
-            <a href="mailto:{{ site.email }}" class="footer-cta">Start a conversation</a>
+            <p>Independent product engineering and design. Fast, reliable web
+                applications, built to launch and easy to keep.</p>
+            <a href="mailto:{{ site.email }}" class="footer-cta">Start a
+                conversation</a>
         </div>
 
         <nav class="footer-nav" aria-label="Services">
             <h2 class="footer-heading">Services</h2>
             <ul>
-                <li><a href="{{ '/#services' | relative_url }}">Web apps</a></li>
-                <li><a href="{{ '/#services' | relative_url }}">Backend &amp; APIs</a></li>
-                <li><a href="{{ '/#services' | relative_url }}">Performance</a></li>
-                <li><a href="{{ '/#services' | relative_url }}">Product design</a></li>
+                <li><a href="{{ '/#services' | relative_url }}">Web
+                        apps</a></li>
+                <li><a href="{{ '/#services' | relative_url }}">Backend &amp;
+                        APIs</a></li>
+                <li><a
+                        href="{{ '/#services' | relative_url }}">Performance</a></li>
+                <li><a href="{{ '/#services' | relative_url }}">Product
+                        design</a></li>
             </ul>
         </nav>
 
@@ -32,17 +37,22 @@
 
         <div class="footer-contact">
             <h2 class="footer-heading">Get in touch</h2>
-            <a href="mailto:{{ site.email }}" class="footer-email">{{ site.email | split: "@" | first }}@<wbr>{{ site.email | split: "@" | last }}</a>
+            <a href="mailto:{{ site.email }}" class="footer-email">{{ site.email
+                | split: "@" | first }}@<wbr>{{ site.email | split: "@" | last
+                }}</a>
             <ul class="footer-links">
-                <li><a href="https://github.com/kennethkenn" rel="me noopener" target="_blank">GitHub ↗</a></li>
-                <li><a href="https://linkedin.com/in/kenneth-buchunju" rel="me noopener" target="_blank">LinkedIn ↗</a></li>
+                <li><a href="https://github.com/kennethkenn" rel="me noopener"
+                        target="_blank">GitHub ↗</a></li>
+                <li><a href="https://linkedin.com/in/kenneth-buchunju"
+                        rel="me noopener" target="_blank">LinkedIn ↗</a></li>
                 <li><a href="{{ '/feed.xml' | relative_url }}">RSS feed</a></li>
             </ul>
         </div>
     </div>
 
     <div class="container footer-bottom">
-        <span>&copy; {{ site.time | date: '%Y' }} The Mint Coder. All rights reserved.</span>
+        <span>&copy; {{ site.time | date: '%Y' }} The Mint Coder. All rights
+            reserved.</span>
         <span>Designed &amp; built by Kenneth Buchunju</span>
         <a href="#top">Back to top ↑</a>
     </div>

@@ -43,8 +43,7 @@ description: Kenneth Buchunju is an independent full-stack engineer and designer
 
     <figure class="bio-image">
       <div class="bio-image-frame">
-        <img src="{{ '/assets/images/profile-mark.png' | relative_url }}" alt="" width="675" height="1049"
-          loading="lazy" decoding="async" aria-hidden="true">
+        {% include mark.html %}
       </div>
       <figcaption>The Mint Coder mark</figcaption>
     </figure>

@@ -1,54 +1,63 @@
 <header id="site-header">
     <div class="container header-container">
-        <a href="{{ '/' | relative_url }}" class="logo" aria-label="{{ site.title }} home">
-            <img src="{{ '/assets/images/profile-mark.png' | relative_url }}" alt="" class="logo-mark"
-                width="675" height="1049" aria-hidden="true">
-            <span class="logo-type">
-                <span class="logo-text">The Mint Coder</span>
-                <span class="logo-meta">Engineer &amp; designer</span>
-            </span>
+        <a href="{{ '/' | relative_url }}" class="logo">
+            {% include mark.html %}
+            <span class="logo-text">The Mint Coder</span>
         </a>
 
         <nav class="nav-menu" id="nav-menu" aria-label="Main navigation">
             <ul>
                 <li>
                     <a href="{{ '/projects' | relative_url }}" class="nav-link"
-                        {% if page.url contains "/projects" %}aria-current="page"{% endif %}>
+                        {% if page.url contains "/projects"
+                        %}aria-current="page" {% endif %}>
                         <span class="nav-label">Work</span>
                     </a>
                 </li>
                 <li>
-                    <a href="{{ '/#services' | relative_url }}" class="nav-link">
+                    <a href="{{ '/#services' | relative_url }}"
+                        class="nav-link">
                         <span class="nav-label">Services</span>
                     </a>
                 </li>
                 <li>
                     <a href="{{ '/blog' | relative_url }}" class="nav-link"
-                        {% if page.url contains "/blog" or page.collection == "posts" %}aria-current="page"{% endif %}>
+                        {% if page.url contains "/blog" or page.collection ==
+                        "posts" %}aria-current="page" {% endif %}>
                         <span class="nav-label">Journal</span>
                     </a>
                 </li>
                 <li>
                     <a href="{{ '/about' | relative_url }}" class="nav-link"
-                        {% if page.url contains "/about" %}aria-current="page"{% endif %}>
+                        {% if page.url contains "/about" %}aria-current="page"
+                        {% endif %}>
                         <span class="nav-label">About</span>
                     </a>
                 </li>
                 <li>
                     <a href="{{ '/contacts' | relative_url }}" class="nav-link"
-                        {% if page.url contains "/contacts" %}aria-current="page"{% endif %}>
+                        {% if page.url contains "/contacts"
+                        %}aria-current="page" {% endif %}>
                         <span class="nav-label">Contact</span>
                     </a>
                 </li>
             </ul>
+
+            <div class="nav-menu-extra">
+                <a href="{{ '/contacts' | relative_url }}" class="btn btn-primary">
+                    Start a project <span class="btn-ico" aria-hidden="true">→</span>
+                </a>
+                <a href="mailto:{{ site.email }}" class="nav-email">{{ site.email }}</a>
+            </div>
         </nav>
 
         <div class="header-actions">
-            <a href="{{ '/contacts' | relative_url }}" class="header-cta">Start a project</a>
-            <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-menu">
+            <a href="{{ '/contacts' | relative_url }}" class="header-cta">Start
+                a project</a>
+            <button class="nav-toggle" aria-label="Toggle navigation"
+                aria-expanded="false" aria-controls="nav-menu">
                 <span class="hamburger"></span>
             </button>
         </div>
     </div>
-    <div class="scroll-progress" aria-hidden="true"><span data-scroll-progress></span></div>
 </header>

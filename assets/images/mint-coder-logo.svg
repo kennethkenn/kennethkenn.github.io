@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="240" viewBox="0 0 1000 240" role="img" aria-label="The Mint Coder" xmlns:c2pa="http://c2pa.org/manifest">
+  <title>The Mint Coder</title>
+  <g transform="translate(10 10) scale(2.2917)">
+    <rect width="96" height="96" rx="24" fill="#0E2A21"/>
+    <polyline points="33,34 19,48 33,62" fill="none" stroke="#34D399" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="63,34 77,48 63,62" fill="none" stroke="#34D399" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <g transform="rotate(22 48 48)">
+      <path d="M48 29 C58 39 58 57 48 67 C38 57 38 39 48 29 Z" fill="#A7F3D0"/>
+      <path d="M48 38 L48 60" fill="none" stroke="#0E2A21" stroke-width="2.5" stroke-linecap="round"/>
+    </g>
+  </g>
+  <text x="256" y="78" font-family="'JetBrains Mono', ui-monospace, Menlo, monospace" font-weight="500" font-size="26" letter-spacing="8" fill="#4B6B5F">THE</text>
+  <text x="252" y="186" font-family="'Space Grotesk', Inter, 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="112" letter-spacing="-3" fill="#0E2A21"><tspan fill="#0A7A57">Mint</tspan> Coder</text>
+</svg>

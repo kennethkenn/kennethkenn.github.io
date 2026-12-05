@@ -13,9 +13,7 @@ description: Kenneth Buchunju - independent full-stack engineer and designer bui
         <p class="hero-status"><span class="status-dot" aria-hidden="true"></span>Available for new projects</p>
 
         <h1 class="hero-title">
-          <span class="hero-line" style="--i:0"><span>I'm Kenneth. I design</span></span>
-          <span class="hero-line" style="--i:1"><span>and build web products,</span></span>
-          <span class="hero-line" style="--i:2"><span>database to interface.</span></span>
+          I'm Kenneth. I design and build web products, database to interface.
         </h1>
 
         <p class="hero-desc">
@@ -33,27 +31,20 @@ description: Kenneth Buchunju - independent full-stack engineer and designer bui
         </div>
       </div>
 
-      <aside class="hero-seal" aria-label="The Mint Coder">
-        <div class="seal-frame">
-          <img src="{{ '/assets/images/profile-mark.png' | relative_url }}" alt="" width="675" height="1049"
-            fetchpriority="high">
+      <dl class="hero-facts">
+        <div>
+          <dt>Based</dt>
+          <dd>Remote, working worldwide</dd>
         </div>
-        <p class="seal-caption"><span>The Mint Coder</span><span>Independent practice</span></p>
-        <dl class="seal-meta">
-          <div>
-            <dt>Based</dt>
-            <dd>Remote, working worldwide</dd>
-          </div>
-          <div>
-            <dt>Reply</dt>
-            <dd>Within two working days</dd>
-          </div>
-          <div>
-            <dt>Building</dt>
-            <dd>A data engine and a small OS</dd>
-          </div>
-        </dl>
-      </aside>
+        <div>
+          <dt>Reply</dt>
+          <dd>Within two working days</dd>
+        </div>
+        <div>
+          <dt>Currently</dt>
+          <dd>Building a data engine and a small OS</dd>
+        </div>
+      </dl>
     </div>
   </section>
 
@@ -63,17 +54,17 @@ description: Kenneth Buchunju - independent full-stack engineer and designer bui
     <div class="container">
       <div class="section-head section-head--split">
         <div class="section-head-main">
-          <h2 class="display">Built, shipped, in use.</h2>
+          <h2 class="display">Selected work</h2>
+          <p class="section-lede">Product applications, backend systems, and low-level tools. A few projects that show the range.</p>
         </div>
         <a href="{{ '/projects' | relative_url }}" class="link-arrow">All projects <span aria-hidden="true">→</span></a>
       </div>
 
-      <div class="work-index" data-work-list>
+      <div class="work-index">
         {% for project in featured %}
         <a class="work-row"
           href="{% if project.demo and project.demo != '#' %}{{ project.demo }}{% elsif project.github and project.github != '#' %}{{ project.github }}{% else %}{{ '/projects' | relative_url }}{% endif %}"
-          {% if project.github and project.github != '#' %}target="_blank" rel="noopener"{% endif %}
-          data-work-row data-image="{{ project.image | relative_url }}">
+          {% if project.github and project.github != '#' %}target="_blank" rel="noopener"{% endif %}>
           <img class="work-row-thumb" src="{{ project.image | relative_url }}" alt="" loading="lazy" decoding="async">
           <span class="work-row-title">{{ project.title }}</span>
           <span class="work-row-outcome">{{ project.outcome | default: project.description | truncatewords: 18 }}</span>
@@ -81,10 +72,6 @@ description: Kenneth Buchunju - independent full-stack engineer and designer bui
           <span class="work-row-arrow" aria-hidden="true">↗</span>
         </a>
         {% endfor %}
-
-        <div class="work-preview" data-work-preview aria-hidden="true">
-          <img src="{{ featured.first.image | relative_url }}" alt="" loading="lazy" decoding="async">
-        </div>
       </div>
     </div>
   </section>
@@ -94,7 +81,7 @@ description: Kenneth Buchunju - independent full-stack engineer and designer bui
     <div class="container">
       <div class="section-head">
         <div class="section-head-main">
-          <h2 class="display">Help across the whole product, not just the ticket.</h2>
+          <h2 class="display">What I do</h2>
           <p class="section-lede">
             Most clients arrive with a rough idea, a stalled build, or a product that has outgrown
             its first version. I can step in at any point and own the path to launch.
@@ -174,10 +161,9 @@ description: Kenneth Buchunju - independent full-stack engineer and designer bui
   <section class="section journal-band" id="journal">
     <div class="container journal-layout">
       <div class="journal-intro">
-        <h2 class="display">Notes from the workbench.</h2>
+        <h2 class="display">Writing</h2>
         <p class="section-lede">
-          Systems, backend architecture, performance, and the craft of keeping software alive.
-          Written while the work is fresh.
+          Notes on systems, backend architecture, performance, and the craft of keeping software alive.
         </p>
         <a href="{{ '/blog' | relative_url }}" class="link-arrow">Read the journal <span aria-hidden="true">→</span></a>
       </div>
@@ -201,7 +187,7 @@ description: Kenneth Buchunju - independent full-stack engineer and designer bui
     <div class="container">
       <div class="section-head">
         <div class="section-head-main">
-          <h2 class="display">A clear path from idea to launch.</h2>
+          <h2 class="display">How I work</h2>
           <p class="section-lede">
             No black boxes and no surprise invoices. You always know what's happening,
             what's next, and what it costs.
@@ -237,12 +223,8 @@ description: Kenneth Buchunju - independent full-stack engineer and designer bui
   <!-- About band -->
   <section class="section section--tight about-band" id="about">
     <div class="container about-band-inner">
-      <div class="about-band-mark" aria-hidden="true">
-        <img src="{{ '/assets/images/profile-mark.png' | relative_url }}" alt="" width="675" height="1049"
-          loading="lazy">
-      </div>
       <div class="about-band-copy">
-        <h2 class="display">You'll be working with Kenneth.</h2>
+        <h2 class="display">A small practice. The whole build.</h2>
         <p>
           I'm a full-stack engineer and designer with a soft spot for systems, clean interfaces,
           and software that lasts. The Mint Coder is my independent practice, small by design so
@@ -258,7 +240,7 @@ description: Kenneth Buchunju - independent full-stack engineer and designer bui
     <div class="container">
       <div class="section-head">
         <div class="section-head-main">
-          <h2 class="display">Pick the shape that fits the problem.</h2>
+          <h2 class="display">Ways to work together</h2>
           <p class="section-lede">
             Every engagement starts with a short call and a written proposal, so you know the
             scope, timeline, and cost before any work begins.
@@ -326,7 +308,7 @@ description: Kenneth Buchunju - independent full-stack engineer and designer bui
   <section class="section" id="faq">
     <div class="container faq-layout">
       <div class="faq-intro">
-        <h2 class="display">Good questions, straight answers.</h2>
+        <h2 class="display">Questions</h2>
         <p>If yours isn't here, send a note. I answer every message personally.</p>
         <a href="{{ '/contacts' | relative_url }}" class="link-arrow">Ask a question <span aria-hidden="true">→</span></a>
       </div>

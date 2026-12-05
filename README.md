@@ -1,6 +1,6 @@
 # Kenneth's Portfolio - The Mint Coder
 
-A portfolio and journal built with Jekyll, designed as a quiet product studio: warm paper, ink, a single emerald accent, and self-hosted typography. The interface stays calm and the work does the talking.
+A portfolio and journal built with Jekyll, designed as a working notebook: warm paper, black ink, one green accent, and self-hosted typography. The interface stays calm and the work does the talking.
 
 ## Features
 
@@ -27,12 +27,12 @@ A portfolio and journal built with Jekyll, designed as a quiet product studio: w
 ### Palette
 
 | Token | Light | Dark |
-| --- | --- | --- |
-| Paper | `#FAFAF7` | `#0B0F0D` |
-| Ink | `#111614` | `#EDF2EE` |
-| Mint | `#0F6B4F` | `#6FE0AF` |
+| ----- | ----------- | ----------- |
+| Paper | `#F4F1E8` | `#101310` |
+| Ink | `#181A17` | `#F0EDE5` |
+| Green | `#0F6B4F` | `#7BD6AE` |
 
-Surface, line, and shadow colors are all derived from these tokens in `_sass/_base.scss`.
+Surface, line, and muted colors are all derived from these tokens in `_sass/_base.scss`.
 
 ### Typography
 
@@ -44,9 +44,10 @@ Fonts are self-hosted as `woff2` in `assets/fonts` and declared in `_sass/_fonts
 
 ### Layout language
 
-- Hairline rules, small uppercase section labels, and restrained shadows
-- Soft rounded cards on warm paper, with a single emerald accent
-- Generous whitespace and an editorial two-column measure
+- Hairline rules, serif headlines, and mono metadata used only where it carries data
+- Flat paper surfaces with almost no rounding, and a single green accent
+- Generous whitespace and a text-first editorial measure
+- The bracket-and-leaf mark is inlined from `_includes/mark.html` so its colors follow light and dark tokens
 
 ## Project Structure
 
@@ -56,6 +57,7 @@ kennethkenn.github.io/
 │   ├── head.html
 │   ├── header.html
 │   ├── footer.html
+│   ├── mark.html          # Inline brand mark, themed with CSS tokens
 │   └── structured-data.html
 ├── _layouts/
 │   ├── default.html
@@ -73,7 +75,7 @@ kennethkenn.github.io/
 ├── _posts/               # Journal entries
 ├── assets/
 │   ├── css/main.scss
-│   ├── js/main.js        # Reveals, previews, filters, canvas, copy buttons
+│   ├── js/main.js        # Header, filters, search, copy buttons
 │   ├── js/dark-mode.js   # Theme toggle and persistence
 │   ├── js/form-handler.js
 │   └── images/
@@ -128,7 +130,7 @@ Add entries to `_data/projects.yml`:
   image: /assets/images/projects/cover.webp
 ```
 
-For the home-page hover preview, the work rows read `data-image` from each featured project.
+For the home-page work list, each featured project renders its image as a small thumbnail on narrow screens.
 
 ### Journal topics
 
@@ -146,7 +148,7 @@ All colors, type stacks, spacing, easing curves, and shadows live at the top of 
 
 ### Motion
 
-Entrance reveals use `[data-reveal]` plus the `is-inview` class. The hero drafting canvas, work previews, magnetic controls, and header progress are initialized in `assets/js/main.js`. The canvas stops when the hero leaves the viewport and draws a single static frame when `prefers-reduced-motion: reduce` is set.
+There is no entrance choreography; the page settles immediately and `prefers-reduced-motion` removes the remaining transitions. `assets/js/main.js` handles the header state, mobile navigation, journal filters, project search, email copying, and code-block copy buttons.
 
 ## License
 

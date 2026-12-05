@@ -19,7 +19,7 @@
     function syncThemeColor() {
         var meta = document.querySelector('meta[name="theme-color"]');
         if (meta) {
-            meta.setAttribute('content', currentTheme() === 'dark' ? '#14253A' : '#F2F6F8');
+            meta.setAttribute('content', currentTheme() === 'dark' ? '#101310' : '#F4F1E8');
         }
     }
 

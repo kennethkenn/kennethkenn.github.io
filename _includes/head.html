@@ -5,13 +5,10 @@
 <link rel="icon" href="{{ '/favicon.svg' | relative_url }}" type="image/svg+xml">
 <link rel="icon" href="{{ '/favicon.ico' | relative_url }}" sizes="any">
 <link rel="apple-touch-icon" href="{{ '/assets/images/apple-touch-icon.png' | relative_url }}">
-<meta name="theme-color" content="#F2F6F8">
-<link rel="preload" href="{{ '/assets/fonts/archivo-var.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+<meta name="theme-color" content="#F4F1E8">
+<link rel="preload" href="{{ '/assets/fonts/zodiak-400.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="{{ '/assets/fonts/general-sans-400.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
 <script>
-  // Flag JS early so progressive-enhancement styles can opt in safely.
-  document.documentElement.classList.add('js');
-
   // Apply the saved theme before first paint to avoid a flash of the wrong theme.
   (function () {
     var theme = 'light';
@@ -27,7 +24,7 @@
     document.documentElement.setAttribute('data-theme', theme);
     var meta = document.querySelector('meta[name="theme-color"]');
     if (meta) {
-      meta.setAttribute('content', theme === 'dark' ? '#14253A' : '#F2F6F8');
+      meta.setAttribute('content', theme === 'dark' ? '#101310' : '#F4F1E8');
     }
   })();
 </script>
