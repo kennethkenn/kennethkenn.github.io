@@ -10,6 +10,8 @@ description: Kenneth Buchunju - independent full-stack engineer and designer bui
   <section class="hero">
     <div class="container hero-inner">
       <div class="hero-main">
+        <p class="hero-prompt" aria-hidden="true"><span class="hero-user">kenneth@mint</span><span class="hero-path">:~$</span> <span class="hero-cmd">whoami</span></p>
+
         <p class="hero-status"><span class="status-dot" aria-hidden="true"></span>Available for new projects</p>
 
         <h1 class="hero-title">

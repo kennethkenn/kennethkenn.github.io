@@ -31,8 +31,8 @@ description: Selected projects by Kenneth Buchunju - web applications, backend s
   <div class="container archive-layout">
     <aside class="archive-side">
       <label class="search-field">
-        <span class="search-label">Search the work</span>
-        <input type="search" placeholder="React, Spring, SQL…" data-project-search
+        <span class="search-label">grep ./work</span>
+        <input type="search" placeholder="react | spring | sql" data-project-search
           aria-controls="project-grid" autocomplete="off">
       </label>
 

@@ -29,8 +29,47 @@ description: Start a project with Kenneth Buchunju. Share what you're building a
   </header>
 
   <div class="container contact-layout">
+    <div class="contact-form-container">
+      <div class="form-head">
+        <h2>Project brief</h2>
+        <span class="form-ref">response &lt; 48h</span>
+      </div>
+
+      <form action="https://formspree.io/f/mbdlnwzw" method="POST">
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" autocomplete="name" required>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@company.com" autocomplete="email" required>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="message">What are you building?</label>
+          <textarea id="message" name="message" rows="6" placeholder="The product, the problem, and what a good outcome would look like…" required></textarea>
+        </div>
+
+        <!-- Honeypot: hidden from people, tempting to bots -->
+        <div class="hp-field" aria-hidden="true">
+          <label for="company-website">Leave this field empty</label>
+          <input type="text" id="company-website" name="_gotcha" tabindex="-1" autocomplete="off">
+        </div>
+
+        <p class="form-status" data-form-status role="status" aria-live="polite" tabindex="-1" hidden></p>
+
+        <button type="submit" class="btn-submit" id="contact-submit">
+          <span class="btn-text">Send project brief</span>
+          <span class="btn-loader" hidden>Sending…</span>
+        </button>
+      </form>
+    </div>
+
     <aside class="contact-aside">
-      <a class="contact-email" href="mailto:{{ site.email }}">{{ site.email }}</a>
+      <a class="contact-email" href="mailto:{{ site.email }}">{{ site.email | split: "@" | first }}@<wbr>{{ site.email | split: "@" | last }}</a>
       <button type="button" class="copy-email" data-copy-email data-email="{{ site.email }}">
         <span data-copy-label>Copy address</span>
       </button>
@@ -69,39 +108,5 @@ description: Start a project with Kenneth Buchunju. Share what you're building a
 
       <p class="contact-note">Nothing here is a commitment. The first call is a chance to compare notes and decide whether I'm the right fit.</p>
     </aside>
-
-    <div class="contact-form-container">
-      <form action="https://formspree.io/f/mbdlnwzw" method="POST">
-        <div class="form-grid">
-          <div class="form-group">
-            <label for="name">Name</label>
-            <input type="text" id="name" name="name" placeholder="Your name" autocomplete="name" required>
-          </div>
-
-          <div class="form-group">
-            <label for="email">Email</label>
-            <input type="email" id="email" name="email" placeholder="you@company.com" autocomplete="email" required>
-          </div>
-        </div>
-
-        <div class="form-group">
-          <label for="message">What are you building?</label>
-          <textarea id="message" name="message" rows="6" placeholder="The product, the problem, and what a good outcome would look like…" required></textarea>
-        </div>
-
-        <!-- Honeypot: hidden from people, tempting to bots -->
-        <div class="hp-field" aria-hidden="true">
-          <label for="company-website">Leave this field empty</label>
-          <input type="text" id="company-website" name="_gotcha" tabindex="-1" autocomplete="off">
-        </div>
-
-        <p class="form-status" data-form-status role="status" aria-live="polite" tabindex="-1" hidden></p>
-
-        <button type="submit" class="btn-submit" id="contact-submit">
-          <span class="btn-text">Send project brief</span>
-          <span class="btn-loader" hidden>Sending…</span>
-        </button>
-      </form>
-    </div>
   </div>
 </section>

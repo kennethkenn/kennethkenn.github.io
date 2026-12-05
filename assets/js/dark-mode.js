@@ -19,7 +19,7 @@
     function syncThemeColor() {
         var meta = document.querySelector('meta[name="theme-color"]');
         if (meta) {
-            meta.setAttribute('content', currentTheme() === 'dark' ? '#101310' : '#F4F1E8');
+            meta.setAttribute('content', currentTheme() === 'dark' ? '#070A08' : '#F5F7F1');
         }
     }
 
@@ -38,10 +38,9 @@
         button.addEventListener('click', toggleTheme);
 
         var actions = document.querySelector('.header-actions');
-        var navToggle = actions && actions.querySelector('.nav-toggle');
 
         if (actions) {
-            actions.insertBefore(button, navToggle || null);
+            actions.appendChild(button);
         } else {
             button.classList.add('is-floating');
             document.body.appendChild(button);

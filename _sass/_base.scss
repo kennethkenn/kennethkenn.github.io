@@ -1,71 +1,71 @@
 // ==========================================================================
 // The Mint Coder - foundations
-// Warm paper, black ink, one green accent. A working notebook, not a pitch
-// deck: strong type, thin rules, and room for the work to breathe.
+// A terminal-native portfolio: phosphor green on graphite, mono type, hard
+// rules, and data laid out like a working notebook. Mobile is the base case.
 // ==========================================================================
 
 :root {
-  color-scheme: light;
+  color-scheme: dark;
 
-  // Paper and ink
-  --paper: #F4F1E8;
-  --paper-2: #ECE7DB;
-  --surface: #FBF9F3;
-  --ink: #181A17;
-  --ink-soft: #3F433D;
-  --muted: #6C716A;
-  --line: #D8D2C4;
-  --line-strong: #B9B2A1;
+  // Surfaces
+  --bg: #070A08;
+  --bg-2: #0A0E0B;
+  --panel: #0D130F;
+  --panel-2: #111914;
+  --ink: #E9F3EC;
+  --ink-2: #B4C6BA;
+  --muted: #7E9285;
+  --line: #1C2A21;
+  --line-strong: #32463A;
 
-  // The accent
-  --accent: #0F6B4F;
-  --accent-soft: rgba(15, 107, 79, 0.10);
-  --accent-ink: #F8FBF8;
-  --danger: #A33A2A;
+  // Signal
+  --accent: #5DF2A6;
+  --accent-soft: rgba(93, 242, 166, 0.10);
+  --accent-ink: #04130B;
+  --danger: #FFB26B;
+  --grid: rgba(180, 198, 186, 0.07);
 
   // Brand mark
-  --brand-bg: #0E2A21;
-  --brand-line: #34D399;
-  --brand-leaf: #A7F3D0;
+  --brand-bg: #0B3B29;
+  --brand-line: #5DF2A6;
+  --brand-leaf: #E4FFF0;
 
   // Type
-  --font-display: 'Zodiak', 'Iowan Old Style', Georgia, serif;
+  --font-display: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
   --font-body: 'General Sans', 'Helvetica Neue', Arial, sans-serif;
-  --font-reading: 'Spectral', 'Iowan Old Style', Georgia, serif;
   --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 
-  // Measure and rhythm
-  --shell: 1180px;
-  --gutter: clamp(1.25rem, 4vw, 2.75rem);
-  --header-h: 68px;
-  --r: 3px;
+  // Structure
+  --shell: 1120px;
+  --gutter: clamp(1rem, 4.5vw, 2.5rem);
+  --topbar: 54px;
+  --tabbar: 58px;
+  --rail: 232px;
+  --r: 0px;
 
   // Motion
-  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
   --ease-soft: cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-[data-theme='dark'] {
-  color-scheme: dark;
+[data-theme='light'] {
+  color-scheme: light;
 
-  --paper: #101310;
-  --paper-2: #171B17;
-  --surface: #1B1F1B;
-  --ink: #F0EDE5;
-  --ink-soft: #C6C4BB;
-  --muted: #8C928A;
-  --line: #2A2F2A;
-  --line-strong: #3E453E;
+  --bg: #F5F7F1;
+  --bg-2: #ECF0E7;
+  --panel: #FFFFFF;
+  --panel-2: #F0F4EC;
+  --ink: #0A120D;
+  --ink-2: #2C3B32;
+  --muted: #5F7167;
+  --line: #D2DBCD;
+  --line-strong: #A6B5A5;
 
-  --accent: #7BD6AE;
-  --accent-soft: rgba(123, 214, 174, 0.12);
-  --accent-ink: #0C1B14;
-  --danger: #E08B7D;
-
-  // Brand mark
-  --brand-bg: #143A2C;
-  --brand-line: #7BD6AE;
-  --brand-leaf: #D9FBE9;
+  --accent: #067A4A;
+  --accent-soft: rgba(6, 122, 74, 0.08);
+  --accent-ink: #F4FFF8;
+  --danger: #A85012;
+  --grid: rgba(10, 18, 13, 0.055);
 }
 
 // --------------------------------------------------------------------------
@@ -79,31 +79,27 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: calc(var(--header-h) + 1.5rem);
-  background: var(--paper);
+  scroll-padding-top: calc(var(--topbar) + 1rem);
+  background: var(--bg);
   -webkit-text-size-adjust: 100%;
 }
 
 body {
   margin: 0;
+  padding-bottom: calc(var(--tabbar) + env(safe-area-inset-bottom, 0px));
   font-family: var(--font-body);
   font-size: 1rem;
   font-weight: 400;
   line-height: 1.65;
-  color: var(--ink-soft);
-  background: var(--paper);
+  color: var(--ink-2);
+  background: var(--bg);
   overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  text-rendering: optimizeLegibility;
-}
-
-body.nav-open {
-  overflow: hidden;
 }
 
 main {
-  padding-top: var(--header-h);
+  padding-top: var(--topbar);
 }
 
 img,
@@ -120,9 +116,9 @@ h5,
 h6 {
   margin: 0;
   font-family: var(--font-display);
-  font-weight: 400;
-  line-height: 1.05;
-  letter-spacing: -0.015em;
+  font-weight: 500;
+  line-height: 1.08;
+  letter-spacing: -0.045em;
   color: var(--ink);
   text-wrap: balance;
 }
@@ -141,8 +137,8 @@ a {
   color: inherit;
   text-decoration-color: var(--line-strong);
   text-decoration-thickness: 1px;
-  text-underline-offset: 0.18em;
-  transition: color 160ms var(--ease-soft), text-decoration-color 160ms var(--ease-soft);
+  text-underline-offset: 0.2em;
+  transition: color 120ms var(--ease-soft), border-color 120ms var(--ease-soft), background-color 120ms var(--ease-soft);
 }
 
 a:hover {
@@ -169,7 +165,7 @@ button {
 
 :focus-visible {
   outline: 2px solid var(--accent);
-  outline-offset: 3px;
+  outline-offset: 2px;
 }
 
 // --------------------------------------------------------------------------
@@ -183,50 +179,55 @@ button {
 }
 
 .section {
-  padding-block: clamp(3.75rem, 7vw, 6rem);
+  padding-block: clamp(2.75rem, 6vw, 4.5rem);
+  border-top: 1px solid var(--line);
 }
 
 .section--tight {
-  padding-block: clamp(2.75rem, 5vw, 4rem);
+  padding-block: clamp(2rem, 4.5vw, 3rem);
 }
 
 .section--tint {
-  background: var(--paper-2);
-  border-block: 1px solid var(--line);
+  background: var(--bg-2);
 }
 
 .section-head {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: flex-end;
-  justify-content: space-between;
-  gap: 1.5rem;
-  margin-bottom: clamp(1.75rem, 3vw, 2.5rem);
+  display: grid;
+  gap: 0.9rem;
+  margin-bottom: clamp(1.5rem, 3vw, 2.25rem);
 }
 
 .section-head-main {
+  display: grid;
+  gap: 0.75rem;
   max-width: 64ch;
 }
 
 .section-head--split > .link-arrow {
-  margin-bottom: 0.25rem;
+  justify-self: start;
 }
 
 .section-lede {
   max-width: 58ch;
-  margin-top: 0.85rem;
-  font-size: 1rem;
-  line-height: 1.62;
+  font-size: 0.94rem;
+  line-height: 1.65;
   color: var(--muted);
 }
 
 .display {
   font-family: var(--font-display);
-  font-weight: 400;
-  font-size: clamp(1.9rem, calc(1.45rem + 2.1vw), 2.85rem);
-  line-height: 1.02;
-  letter-spacing: -0.022em;
+  font-weight: 500;
+  font-size: clamp(1.6rem, calc(1.1rem + 2.6vw), 2.6rem);
+  line-height: 1.04;
+  letter-spacing: -0.055em;
   color: var(--ink);
+}
+
+h2.display::before {
+  content: '## ';
+  color: var(--accent);
+  font-weight: 400;
+  letter-spacing: -0.08em;
 }
 
 .rule {
@@ -237,42 +238,55 @@ button {
 
 .meta {
   font-family: var(--font-mono);
-  font-size: 0.72rem;
-  font-weight: 400;
-  letter-spacing: 0;
+  font-size: 0.58rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
   color: var(--muted);
 }
 
 // --------------------------------------------------------------------------
 // Controls
 // --------------------------------------------------------------------------
-.btn {
+.btn,
+.btn-secondary,
+.btn-submit {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 0.55rem;
-  min-height: 2.85rem;
-  padding: 0.7rem 1.1rem;
-  border: 1px solid var(--ink);
-  border-radius: var(--r);
-  font-family: var(--font-body);
-  font-size: 0.875rem;
-  font-weight: 600;
+  min-height: 46px;
+  padding: 0.7rem 1rem;
+  border: 1px solid var(--line-strong);
+  border-radius: 0;
+  background: transparent;
+  color: var(--ink);
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  font-weight: 500;
   line-height: 1;
-  letter-spacing: -0.005em;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
   text-decoration: none;
-  transition: background-color 180ms var(--ease-soft), border-color 180ms var(--ease-soft), color 180ms var(--ease-soft);
+  transition: background-color 120ms var(--ease-soft), border-color 120ms var(--ease-soft), color 120ms var(--ease-soft);
+}
+
+.btn:hover,
+.btn-secondary:hover,
+.btn-submit:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  text-decoration: none;
 }
 
 .btn-primary {
-  background: var(--ink);
-  color: var(--paper);
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--accent-ink);
 }
 
 .btn-primary:hover {
-  background: var(--accent);
-  border-color: var(--accent);
-  color: var(--accent-ink);
+  background: transparent;
+  color: var(--accent);
 }
 
 .btn-ghost {
@@ -280,30 +294,23 @@ button {
   color: var(--ink);
 }
 
-.btn-ghost:hover {
-  background: transparent;
-  border-color: var(--accent);
-  color: var(--accent);
-}
-
 .btn-light {
-  background: var(--paper);
-  border-color: var(--paper);
-  color: var(--ink);
+  border-color: var(--accent-ink);
+  background: var(--accent-ink);
+  color: var(--bg);
 }
 
 .btn-light:hover {
-  background: var(--accent);
-  border-color: var(--accent);
+  background: transparent;
   color: var(--accent-ink);
 }
 
 .btn-ico,
 .btn-ghost-arrow {
   display: inline-block;
-  font-size: 1em;
-  line-height: 0;
-  transition: transform 220ms var(--ease);
+  font-size: 0.85em;
+  line-height: 1;
+  transition: transform 160ms var(--ease);
 }
 
 .btn:hover .btn-ico,
@@ -315,19 +322,20 @@ button {
   display: inline-flex;
   align-items: center;
   gap: 0.4rem;
-  padding-bottom: 0.15rem;
+  padding-bottom: 0.2rem;
   border-bottom: 1px solid var(--line-strong);
-  font-family: var(--font-body);
-  font-size: 0.82rem;
-  font-weight: 600;
-  letter-spacing: -0.005em;
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
   text-decoration: none;
   white-space: nowrap;
 }
 
 .link-arrow span {
   display: inline-block;
-  transition: transform 220ms var(--ease);
+  transition: transform 160ms var(--ease);
 }
 
 .link-arrow:hover span {
@@ -336,16 +344,14 @@ button {
 
 .status-dot {
   display: inline-block;
-  width: 7px;
-  height: 7px;
+  width: 6px;
+  height: 6px;
   flex: 0 0 auto;
-  border-radius: 50%;
   background: var(--accent);
-  box-shadow: 0 0 0 4px var(--accent-soft);
 }
 
 // --------------------------------------------------------------------------
-// Motion: only responses to the reader. No entrance choreography.
+// Motion: responses only. No entrance choreography.
 // --------------------------------------------------------------------------
 @media (prefers-reduced-motion: reduce) {
   html {
@@ -370,16 +376,18 @@ button {
   left: 1rem;
   z-index: 2000;
   padding: 0.7rem 1rem;
-  background: var(--ink);
-  color: var(--paper);
-  font-family: var(--font-body);
-  font-size: 0.85rem;
+  background: var(--accent);
+  color: var(--accent-ink);
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
   text-decoration: none;
 }
 
 .skip-to-main:focus {
-  top: 1rem;
-  color: var(--paper);
+  top: calc(var(--topbar) + 0.5rem);
+  color: var(--accent-ink);
 }
 
 .visually-hidden {
@@ -399,21 +407,32 @@ button {
 }
 
 // --------------------------------------------------------------------------
-// Small screens
+// Tablet and up: no bottom tab bar
 // --------------------------------------------------------------------------
-@media (max-width: 900px) {
+@media (min-width: 768px) {
   :root {
-    --header-h: 60px;
+    --topbar: 60px;
   }
 
-  .section-head,
-  .section-head--split {
-    align-items: flex-start;
-    flex-direction: column;
-    gap: 0.9rem;
+  body {
+    padding-bottom: 0;
+  }
+}
+
+// --------------------------------------------------------------------------
+// Desktop: persistent rail
+// --------------------------------------------------------------------------
+@media (min-width: 1024px) {
+  :root {
+    --topbar: 0px;
   }
 
-  .section-head--split > .link-arrow {
-    margin-top: 0.25rem;
+  html {
+    scroll-padding-top: 1rem;
+  }
+
+  main {
+    margin-left: var(--rail);
+    padding-top: 0;
   }
 }
