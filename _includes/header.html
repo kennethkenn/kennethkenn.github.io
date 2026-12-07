@@ -14,34 +14,34 @@
                     <a href="{{ '/projects' | relative_url }}" class="nav-link"
                         {% if page.url contains "/projects"
                         %}aria-current="page" {% endif %}>
-                        {% include icons.html name="code" %}<span class="nav-label">Work</span>
+                        <span class="nav-icon">{% include icons.html name="grid" %}</span><span class="nav-label">Work</span>
                     </a>
                 </li>
                 <li>
                     <a href="{{ '/#services' | relative_url }}"
                         class="nav-link">
-                        {% include icons.html name="db" %}<span class="nav-label">Services</span>
+                        <span class="nav-icon">{% include icons.html name="terminal" %}</span><span class="nav-label">Services</span>
                     </a>
                 </li>
                 <li>
                     <a href="{{ '/blog' | relative_url }}" class="nav-link"
                         {% if page.url contains "/blog" or page.collection ==
                         "posts" %}aria-current="page" {% endif %}>
-                        {% include icons.html name="plus" %}<span class="nav-label">Journal</span>
+                        <span class="nav-icon">{% include icons.html name="doc" %}</span><span class="nav-label">Journal</span>
                     </a>
                 </li>
                 <li>
                     <a href="{{ '/about' | relative_url }}" class="nav-link"
                         {% if page.url contains "/about" %}aria-current="page"
                         {% endif %}>
-                        {% include icons.html name="chevron" %}<span class="nav-label">About</span>
+                        <span class="nav-icon">{% include icons.html name="user" %}</span><span class="nav-label">About</span>
                     </a>
                 </li>
                 <li>
                     <a href="{{ '/contacts' | relative_url }}" class="nav-link"
                         {% if page.url contains "/contacts"
                         %}aria-current="page" {% endif %}>
-                        {% include icons.html name="mail" %}<span class="nav-label">Contact</span>
+                        <span class="nav-icon">{% include icons.html name="mail" %}</span><span class="nav-label">Contact</span>
                     </a>
                 </li>
             </ul>

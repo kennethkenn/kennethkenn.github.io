@@ -19,8 +19,8 @@ description: Kenneth Buchunju - independent full-stack engineer and designer bui
         </h1>
 
         <p class="hero-desc">
-          Independent engineer and designer. One person accountable for the whole build:
-          the data model, the API, the interface, and the details that make it feel finished.
+          One person accountable for the whole build: the data model, the API, the interface,
+          and the details that make it feel finished.
         </p>
 
         <div class="hero-actions">
@@ -33,19 +33,18 @@ description: Kenneth Buchunju - independent full-stack engineer and designer bui
         </div>
       </div>
 
-      <div class="hero-illustration" aria-hidden="true">
-        <svg viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg">
-          <defs>
-            <pattern id="hero-grid" width="20" height="20" patternUnits="userSpaceOnUse">
-              <path d="M 20 0 L 0 0 0 20" fill="none" stroke="currentColor" stroke-width="0.5" opacity="0.35"/>
-            </pattern>
-          </defs>
-          <rect width="240" height="240" fill="url(#hero-grid)"/>
-          <circle cx="120" cy="120" r="72" fill="none" stroke="var(--accent)" stroke-width="1.2" opacity="0.6"/>
-          <circle cx="120" cy="120" r="40" fill="none" stroke="var(--accent)" stroke-width="1" opacity="0.4"/>
-          <path d="M 48 120 L 192 120 M 120 48 L 120 192" stroke="var(--accent)" stroke-width="0.8" opacity="0.5"/>
-          <rect x="104" y="104" width="32" height="32" fill="var(--accent)" opacity="0.15" stroke="var(--accent)" stroke-width="1"/>
-        </svg>
+      <div class="hero-visual">
+        <figure class="hero-shot hero-shot--primary">
+          <img src="{{ '/assets/images/projects/personal-finance-tracker.webp' | relative_url }}"
+            alt="Personal finance dashboard with income, spending, and savings goals" decoding="async">
+          <figcaption><span>01</span> Finance dashboard</figcaption>
+        </figure>
+        <figure class="hero-shot hero-shot--secondary">
+          <img src="{{ '/assets/images/projects/enterprise-inventory-system.webp' | relative_url }}"
+            alt="Enterprise inventory dashboard with stock levels and a live activity feed" loading="lazy" decoding="async">
+          <figcaption><span>02</span> Inventory platform</figcaption>
+        </figure>
+        <p class="hero-visual-note"><span class="status-dot" aria-hidden="true"></span>selected builds / 2025-26</p>
       </div>
 
       <dl class="hero-facts">
@@ -77,16 +76,27 @@ description: Kenneth Buchunju - independent full-stack engineer and designer bui
         <a href="{{ '/projects' | relative_url }}" class="link-arrow">All projects <span aria-hidden="true">→</span></a>
       </div>
 
-      <div class="work-index">
+      <div class="work-grid">
         {% for project in featured %}
-        <a class="work-row"
-          href="{% if project.demo and project.demo != '#' %}{{ project.demo }}{% elsif project.github and project.github != '#' %}{{ project.github }}{% else %}{{ '/projects' | relative_url }}{% endif %}"
+        {% assign project_href = '/projects' | relative_url %}
+        {% if project.demo and project.demo != '#' %}{% assign project_href = project.demo %}
+        {% elsif project.github and project.github != '#' %}{% assign project_href = project.github %}{% endif %}
+        <a class="work-card" href="{{ project_href }}"
           {% if project.github and project.github != '#' %}target="_blank" rel="noopener"{% endif %}>
-          <img class="work-row-thumb" src="{{ project.image | relative_url }}" alt="" loading="lazy" decoding="async">
-          <span class="work-row-title">{{ project.title }}</span>
-          <span class="work-row-outcome">{{ project.outcome | default: project.description | truncatewords: 18 }}</span>
-          <span class="work-row-stack">{{ project.tech }}</span>
-          <span class="work-row-arrow" aria-hidden="true">↗</span>
+          <figure class="work-card-media">
+            <img src="{{ project.image | relative_url }}" alt="Screenshot of {{ project.title }}" loading="lazy" decoding="async">
+            <span class="work-card-index">0{{ forloop.index }}</span>
+          </figure>
+          <div class="work-card-body">
+            <span class="work-card-kicker">{{ project.tech | split: ', ' | first }}</span>
+            <h3>{{ project.title }}</h3>
+            <p>{{ project.outcome | default: project.description | truncatewords: 12 }}</p>
+            <div class="work-card-tags">
+              {% assign project_tech = project.tech | split: ', ' %}
+              {% for tech in project_tech limit:3 %}<span>{{ tech }}</span>{% endfor %}
+            </div>
+            <span class="work-card-cta">Open project <span aria-hidden="true">↗</span></span>
+          </div>
         </a>
         {% endfor %}
       </div>
@@ -100,75 +110,75 @@ description: Kenneth Buchunju - independent full-stack engineer and designer bui
         <div class="section-head-main">
           <h2 class="display">What I do</h2>
           <p class="section-lede">
-            Most clients arrive with a rough idea, a stalled build, or a product that has outgrown
-            its first version. I can step in at any point and own the path to launch.
+            From a rough idea, a stalled build, or a product outgrowing v1, I can step in and
+            own the path to launch.
           </p>
         </div>
       </div>
 
-      <div class="service-rows">
-        <article class="service-row">
-          <div>
-            <h3>Web app development</h3>
-            <p class="service-best">Best for founders shipping a first or second version.</p>
+      <div class="service-grid">
+        <article class="service-card">
+          <div class="service-card-top">
+            <span class="service-icon">{% include icons.html name="window" %}</span>
+            <span class="service-index">01</span>
           </div>
-          <div class="service-detail">
-            <p>New products, MVPs, and internal tools, designed and built as one coherent system.</p>
-            <ul class="service-list">
-              <li>Product scoping and UX flows</li>
-              <li>Responsive front end in React, Next.js, or Angular</li>
-              <li>Backend, database, and deployment</li>
-              <li>Documentation and a clean handover</li>
-            </ul>
-          </div>
+          <span class="service-kicker">Founders / v1</span>
+          <h3>Web app development</h3>
+          <p>New products, MVPs, and internal tools built as one coherent system.</p>
+          <ul class="service-tags">
+            <li>UX flows</li>
+            <li>React / Next</li>
+            <li>Backend</li>
+            <li>Launch</li>
+          </ul>
         </article>
 
-        <article class="service-row">
-          <div>
-            <h3>Backend &amp; APIs</h3>
-            <p class="service-best">Best for products with real data and real users.</p>
+        <article class="service-card">
+          <div class="service-card-top">
+            <span class="service-icon">{% include icons.html name="db" %}</span>
+            <span class="service-index">02</span>
           </div>
-          <div class="service-detail">
-            <p>Services that stay fast and predictable as usage grows, and stay easy to change.</p>
-            <ul class="service-list">
-              <li>Data modelling and SQL design</li>
-              <li>REST APIs and third-party integrations</li>
-              <li>Authentication and access control</li>
-              <li>Tests, logging, and observability</li>
-            </ul>
-          </div>
+          <span class="service-kicker">Data / users</span>
+          <h3>Backend &amp; APIs</h3>
+          <p>Services that stay fast, predictable, and easy to change as usage grows.</p>
+          <ul class="service-tags">
+            <li>Data modelling</li>
+            <li>REST APIs</li>
+            <li>Auth</li>
+            <li>Observability</li>
+          </ul>
         </article>
 
-        <article class="service-row">
-          <div>
-            <h3>Performance &amp; reliability</h3>
-            <p class="service-best">Best for a product that has outgrown its first build.</p>
+        <article class="service-card">
+          <div class="service-card-top">
+            <span class="service-icon">{% include icons.html name="gauge" %}</span>
+            <span class="service-index">03</span>
           </div>
-          <div class="service-detail">
-            <p>Find out why it's slow, fragile, or expensive, then fix the cause instead of the symptom.</p>
-            <ul class="service-list">
-              <li>Profiling and load testing</li>
-              <li>Refactoring and caching strategies</li>
-              <li>Database query tuning</li>
-              <li>Monitoring and alerting</li>
-            </ul>
-          </div>
+          <span class="service-kicker">Scale / reliability</span>
+          <h3>Performance &amp; reliability</h3>
+          <p>Find the cause of a slow or fragile system, then fix it properly.</p>
+          <ul class="service-tags">
+            <li>Profiling</li>
+            <li>Caching</li>
+            <li>Query tuning</li>
+            <li>Monitoring</li>
+          </ul>
         </article>
 
-        <article class="service-row">
-          <div>
-            <h3>Product design &amp; UI</h3>
-            <p class="service-best">Best for teams who care how the product feels.</p>
+        <article class="service-card">
+          <div class="service-card-top">
+            <span class="service-icon">{% include icons.html name="pen" %}</span>
+            <span class="service-index">04</span>
           </div>
-          <div class="service-detail">
-            <p>Interfaces that explain themselves: clear, consistent, and comfortable to use.</p>
-            <ul class="service-list">
-              <li>UX audits and wireframes</li>
-              <li>Design systems and reusable components</li>
-              <li>Accessible, responsive interfaces</li>
-              <li>Interaction and motion detail</li>
-            </ul>
-          </div>
+          <span class="service-kicker">Product / interface</span>
+          <h3>Product design &amp; UI</h3>
+          <p>Interfaces that explain themselves, with a system your team can reuse.</p>
+          <ul class="service-tags">
+            <li>UX audits</li>
+            <li>Design systems</li>
+            <li>Accessibility</li>
+            <li>Motion</li>
+          </ul>
         </article>
       </div>
     </div>
@@ -189,6 +199,7 @@ description: Kenneth Buchunju - independent full-stack engineer and designer bui
         {% for post in site.posts limit:3 %}
         <li class="journal-item">
           <a href="{{ post.url | relative_url }}">
+            <span class="journal-icon" aria-hidden="true">{% include icons.html name="doc" %}</span>
             <time class="journal-date" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %-d, %Y" }}</time>
             <span class="journal-title">{{ post.title }}</span>
             <span class="journal-topic">{{ post.tags.first | default: post.categories.first }}</span>
@@ -214,24 +225,36 @@ description: Kenneth Buchunju - independent full-stack engineer and designer bui
 
       <div class="process-grid">
         <article class="step">
-          <span class="step-num">01</span>
+          <div class="step-top">
+            <span class="step-icon">{% include icons.html name="chat" %}</span>
+            <span class="step-num">01</span>
+          </div>
           <h3>Intro call</h3>
-          <p>A 30-minute conversation about the goal, the constraints, and what success looks like. You'll leave with an honest recommendation, even if we don't work together.</p>
+          <p>A 30-minute call about the goal, constraints, and what success looks like.</p>
         </article>
         <article class="step">
-          <span class="step-num">02</span>
+          <div class="step-top">
+            <span class="step-icon">{% include icons.html name="doc" %}</span>
+            <span class="step-num">02</span>
+          </div>
           <h3>Written proposal</h3>
-          <p>Scope, timeline, milestones, and a fixed price. Nothing starts until the plan is clear and you're comfortable with it.</p>
+          <p>Scope, timeline, milestones, and a fixed price before work begins.</p>
         </article>
         <article class="step">
-          <span class="step-num">03</span>
+          <div class="step-top">
+            <span class="step-icon">{% include icons.html name="code" %}</span>
+            <span class="step-num">03</span>
+          </div>
           <h3>Build in the open</h3>
-          <p>A shared board, a staging link, and a demo every week. You watch the product take shape instead of waiting for a reveal.</p>
+          <p>A shared board and weekly demos, so you watch the product take shape.</p>
         </article>
         <article class="step">
-          <span class="step-num">04</span>
+          <div class="step-top">
+            <span class="step-icon">{% include icons.html name="rocket" %}</span>
+            <span class="step-num">04</span>
+          </div>
           <h3>Launch &amp; handover</h3>
-          <p>Deployment, documentation, and a clean handover. The code is yours, and I stay available for 30 days after launch.</p>
+          <p>Deployment, documentation, and a clean handover. The code is yours.</p>
         </article>
       </div>
     </div>
@@ -243,12 +266,18 @@ description: Kenneth Buchunju - independent full-stack engineer and designer bui
       <div class="about-band-copy">
         <h2 class="display">A small practice. The whole build.</h2>
         <p>
-          I'm a full-stack engineer and designer with a soft spot for systems, clean interfaces,
-          and software that lasts. The Mint Coder is my independent practice, small by design so
-          the work stays personal.
+          Full-stack engineer and designer with a soft spot for systems, clean interfaces,
+          and software that lasts. The Mint Coder is small by design, so the work stays personal.
         </p>
       </div>
-      <a href="{{ '/about' | relative_url }}" class="link-arrow">Read the full story <span aria-hidden="true">→</span></a>
+      <div class="about-band-visual">
+        <div class="about-mosaic" aria-hidden="true">
+          <img src="{{ '/assets/images/projects/algorithm-visualizer.webp' | relative_url }}" alt="" loading="lazy" decoding="async">
+          <img src="{{ '/assets/images/projects/e-commerce-storefront.webp' | relative_url }}" alt="" loading="lazy" decoding="async">
+          <span class="about-mosaic-mark">{% include mark.html %}</span>
+        </div>
+        <a href="{{ '/about' | relative_url }}" class="link-arrow">Read the full story <span aria-hidden="true">→</span></a>
+      </div>
     </div>
   </section>
 
@@ -265,58 +294,54 @@ description: Kenneth Buchunju - independent full-stack engineer and designer bui
         </div>
       </div>
 
-      <div class="engage-table">
-        <div class="engage-row engage-row--head" aria-hidden="true">
-          <span>Format</span>
-          <span>Good for</span>
-          <span>Includes</span>
-          <span></span>
-        </div>
-
-        <div class="engage-row">
-          <div class="engage-name">
+      <div class="engage-cards">
+        <article class="engage-card">
+          <div class="engage-card-top">
+            <span class="engage-icon">{% include icons.html name="package" %}</span>
             <span class="engage-tag">Fixed scope</span>
-            <h3>Project build</h3>
           </div>
-          <p class="engage-for">A defined product, from first sketch to launch.</p>
+          <h3>Project build</h3>
+          <p>A defined product, from first sketch to launch.</p>
           <ul class="engage-list">
             <li>Discovery and UX</li>
             <li>Design and development</li>
             <li>Weekly demos</li>
-            <li>30 days of post-launch support</li>
+            <li>30-day support</li>
           </ul>
           <a href="{{ '/contacts' | relative_url }}" class="link-arrow">Discuss a project <span aria-hidden="true">→</span></a>
-        </div>
+        </article>
 
-        <div class="engage-row">
-          <div class="engage-name">
+        <article class="engage-card">
+          <div class="engage-card-top">
+            <span class="engage-icon">{% include icons.html name="loop" %}</span>
             <span class="engage-tag">Ongoing</span>
-            <h3>Product partnership</h3>
           </div>
-          <p class="engage-for">A senior engineer on call for the long haul.</p>
+          <h3>Product partnership</h3>
+          <p>A senior engineer on call for the long haul.</p>
           <ul class="engage-list">
             <li>Continuous improvements</li>
             <li>New features and fixes</li>
-            <li>Performance and reliability</li>
-            <li>Flexible monthly scope</li>
+            <li>Performance work</li>
+            <li>Flexible scope</li>
           </ul>
           <a href="{{ '/contacts' | relative_url }}" class="link-arrow">Talk about a retainer <span aria-hidden="true">→</span></a>
-        </div>
+        </article>
 
-        <div class="engage-row">
-          <div class="engage-name">
+        <article class="engage-card">
+          <div class="engage-card-top">
+            <span class="engage-icon">{% include icons.html name="search" %}</span>
             <span class="engage-tag">Short engagement</span>
-            <h3>Technical audit</h3>
           </div>
-          <p class="engage-for">A clear diagnosis of what's slowing you down.</p>
+          <h3>Technical audit</h3>
+          <p>A clear diagnosis of what's slowing you down.</p>
           <ul class="engage-list">
-            <li>Code and architecture review</li>
+            <li>Architecture review</li>
             <li>Performance profiling</li>
             <li>Prioritised fixes</li>
-            <li>A written report</li>
+            <li>Written report</li>
           </ul>
           <a href="{{ '/contacts' | relative_url }}" class="link-arrow">Request an audit <span aria-hidden="true">→</span></a>
-        </div>
+        </article>
       </div>
     </div>
   </section>

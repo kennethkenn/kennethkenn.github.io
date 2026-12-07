@@ -89,6 +89,7 @@
   .category-badge,
   .blog-card-footer,
   .bio-image figcaption,
+  .bio-visual-caption,
   .now-card > span,
   .form-ref,
   .cta-note,
@@ -101,6 +102,26 @@
   .page-hero-meta dd,
   .cta-email {
     font-size: 0.8rem;
+  }
+
+  .hero-shot figcaption,
+  .hero-visual-note,
+  .work-card-kicker,
+  .service-kicker,
+  .service-index,
+  .project-kicker,
+  .engage-tag,
+  .now-card-top > span:last-child {
+    font-size: 0.66rem;
+  }
+
+  .work-card-index,
+  .project-index,
+  .work-card-cta,
+  .work-card-tags span,
+  .service-tags li,
+  .project-content .tech-badge {
+    font-size: 0.62rem;
   }
 
   // ------------------------------------------------------------------------
@@ -133,7 +154,10 @@
   }
 
   .work-row-outcome,
+  .work-card p,
   .project-content > p,
+  .service-card > p,
+  .engage-card > p,
   .post-excerpt,
   .archive-note,
   .engage-for,
@@ -154,6 +178,7 @@
   }
 
   .engage-list li,
+  .engage-card .engage-list li,
   .not-found-text {
     font-size: 0.86rem;
   }

@@ -69,8 +69,12 @@ description: Start a project with Kenneth Buchunju. Share what you're building a
     </div>
 
     <aside class="contact-aside">
-      <a class="contact-email" href="mailto:{{ site.email }}">{{ site.email | split: "@" | first }}@<wbr>{{ site.email | split: "@" | last }}</a>
+      <a class="contact-email" href="mailto:{{ site.email }}">
+        <span class="contact-email-icon" aria-hidden="true">{% include icons.html name="mail" %}</span>
+        <span>{{ site.email | split: "@" | first }}@<wbr>{{ site.email | split: "@" | last }}</span>
+      </a>
       <button type="button" class="copy-email" data-copy-email data-email="{{ site.email }}">
+        <span class="copy-email-icon" aria-hidden="true">{% include icons.html name="copy" %}</span>
         <span data-copy-label>Copy address</span>
       </button>
 
@@ -82,17 +86,23 @@ description: Start a project with Kenneth Buchunju. Share what you're building a
       <ul class="contact-links">
         <li>
           <a href="https://github.com/kennethkenn" rel="me noopener" target="_blank">
-            GitHub <span aria-hidden="true">↗</span>
+            <span class="contact-link-icon" aria-hidden="true">{% include icons.html name="github" %}</span>
+            <span>GitHub</span>
+            <span class="contact-link-arrow" aria-hidden="true">↗</span>
           </a>
         </li>
         <li>
           <a href="https://linkedin.com/in/kenneth-buchunju" rel="me noopener" target="_blank">
-            LinkedIn <span aria-hidden="true">↗</span>
+            <span class="contact-link-icon" aria-hidden="true">{% include icons.html name="linkedin" %}</span>
+            <span>LinkedIn</span>
+            <span class="contact-link-arrow" aria-hidden="true">↗</span>
           </a>
         </li>
         <li>
           <a href="{{ '/feed.xml' | relative_url }}">
-            RSS feed
+            <span class="contact-link-icon" aria-hidden="true">{% include icons.html name="rss" %}</span>
+            <span>RSS feed</span>
+            <span class="contact-link-arrow" aria-hidden="true">↗</span>
           </a>
         </li>
       </ul>

@@ -35,18 +35,24 @@ description: Kenneth Buchunju is an independent full-stack engineer and designer
   <section class="about-bio container">
     <div class="bio-content">
       <h2 class="display">Curiosity first. Then craft.</h2>
-      <p>I started by taking things apart to see how they worked: websites, games, operating systems. That curiosity became a career spent building software end to end: the data model, the API, the interface, and the deployment.</p>
-      <p>Today I work with founders and small teams who need a product built properly, without the overhead of a large agency. I care about clarity, maintainability, and the details people notice even when they can't name them.</p>
-      <p>When I'm not building for clients, I'm writing about systems and performance, or working on a small kernel and a data engine of my own.</p>
+      <p>I started by taking things apart to see how they worked: websites, games, operating systems. That curiosity became a career building software end to end: the data model, the API, the interface, and the deployment.</p>
+      <p>Today I work with founders and small teams who need a product built properly, without the overhead of a large agency. I care about clarity, maintainability, and the details people notice even when they can't name them. Off the clock, I write about systems and performance, or work on a small kernel and data engine of my own.</p>
       <span class="bio-signature">Kenneth Buchunju, The Mint Coder</span>
     </div>
 
-    <figure class="bio-image">
-      <div class="bio-image-frame">
-        {% include mark.html %}
+    <div class="bio-visual">
+      <div class="bio-mosaic" aria-hidden="true">
+        <img class="bio-mosaic-large"
+          src="{{ '/assets/images/projects/algorithm-visualizer.webp' | relative_url }}"
+          alt="" loading="lazy" decoding="async">
+        <img src="{{ '/assets/images/projects/personal-finance-tracker.webp' | relative_url }}"
+          alt="" loading="lazy" decoding="async">
+        <img src="{{ '/assets/images/projects/enterprise-inventory-system.webp' | relative_url }}"
+          alt="" loading="lazy" decoding="async">
+        <span class="bio-mosaic-mark">{% include mark.html %}</span>
       </div>
-      <figcaption>The Mint Coder mark</figcaption>
-    </figure>
+      <p class="bio-visual-caption"><span class="status-dot" aria-hidden="true"></span>Selected builds / 2025-26</p>
+    </div>
   </section>
 
   <section class="principles container">
@@ -59,16 +65,25 @@ description: Kenneth Buchunju is an independent full-stack engineer and designer
 
     <div class="principle-list">
       <article class="principle">
-        <h3>Clarity over cleverness</h3>
-        <p>The best code reads like a clear sentence. I optimise for the next person who has to understand it, including your future team.</p>
+        <span class="principle-icon">{% include icons.html name="eye" %}</span>
+        <div class="principle-copy">
+          <h3>Clarity over cleverness</h3>
+          <p>The best code reads like a clear sentence. I optimise for the next person who has to understand it.</p>
+        </div>
       </article>
       <article class="principle">
-        <h3>Measure, then decide</h3>
-        <p>Performance work starts with evidence. Profilers, traces, and benchmarks decide where the effort goes, never guesses.</p>
+        <span class="principle-icon">{% include icons.html name="gauge" %}</span>
+        <div class="principle-copy">
+          <h3>Measure, then decide</h3>
+          <p>Profilers, traces, and benchmarks decide where the effort goes, never guesses.</p>
+        </div>
       </article>
       <article class="principle">
-        <h3>Finish the edges</h3>
-        <p>The last ten percent is the product: empty states, error messages, loading, and the details nobody puts in a ticket.</p>
+        <span class="principle-icon">{% include icons.html name="check" %}</span>
+        <div class="principle-copy">
+          <h3>Finish the edges</h3>
+          <p>The last ten percent is the product: empty states, errors, loading, and the details nobody puts in a ticket.</p>
+        </div>
       </article>
     </div>
   </section>
@@ -84,6 +99,7 @@ description: Kenneth Buchunju is an independent full-stack engineer and designer
     <div class="skills-grid">
       <article class="skill-card">
         <div class="skill-title">
+          <span class="skill-icon">{% include icons.html name="code" %}</span>
           <span class="skill-kicker">Core</span>
           <h3>Languages</h3>
         </div>
@@ -98,6 +114,7 @@ description: Kenneth Buchunju is an independent full-stack engineer and designer
 
       <article class="skill-card">
         <div class="skill-title">
+          <span class="skill-icon">{% include icons.html name="window" %}</span>
           <span class="skill-kicker">Front end</span>
           <h3>Interfaces</h3>
         </div>
@@ -112,6 +129,7 @@ description: Kenneth Buchunju is an independent full-stack engineer and designer
 
       <article class="skill-card">
         <div class="skill-title">
+          <span class="skill-icon">{% include icons.html name="db" %}</span>
           <span class="skill-kicker">Back end</span>
           <h3>Services &amp; data</h3>
         </div>
@@ -126,6 +144,7 @@ description: Kenneth Buchunju is an independent full-stack engineer and designer
 
       <article class="skill-card">
         <div class="skill-title">
+          <span class="skill-icon">{% include icons.html name="terminal" %}</span>
           <span class="skill-kicker">Delivery</span>
           <h3>DevOps</h3>
         </div>
@@ -140,6 +159,7 @@ description: Kenneth Buchunju is an independent full-stack engineer and designer
 
       <article class="skill-card">
         <div class="skill-title">
+          <span class="skill-icon">{% include icons.html name="package" %}</span>
           <span class="skill-kicker">Beyond web</span>
           <h3>Apps &amp; systems</h3>
         </div>
@@ -163,19 +183,19 @@ description: Kenneth Buchunju is an independent full-stack engineer and designer
 
     <div class="now-grid">
       <article class="now-card">
-        <span>Founders</span>
+        <div class="now-card-top"><span class="now-icon">{% include icons.html name="rocket" %}</span><span>Founders</span></div>
         <h3>Shipping a first real version</h3>
-        <p>You have a validated idea and need one partner who can take it from wireframe to production without a handoff.</p>
+        <p>A validated idea and one partner to take it from wireframe to production without a handoff.</p>
       </article>
       <article class="now-card">
-        <span>Teams</span>
+        <div class="now-card-top"><span class="now-icon">{% include icons.html name="search" %}</span><span>Teams</span></div>
         <h3>Steadying a stalled build</h3>
-        <p>You have code and momentum has stalled. You need someone senior to review the path, make the calls, and get it moving again.</p>
+        <p>Code exists but momentum has stalled. You need someone senior to review the path and get it moving.</p>
       </article>
       <article class="now-card">
-        <span>Products</span>
+        <div class="now-card-top"><span class="now-icon">{% include icons.html name="gauge" %}</span><span>Products</span></div>
         <h3>Outgrowing version one</h3>
-        <p>The app works, but it's slow, brittle, or hard to change. Time for a careful redesign of the parts that matter.</p>
+        <p>The app works, but it's slow, brittle, or hard to change. Time to redesign the parts that matter.</p>
       </article>
     </div>
   </section>
@@ -190,17 +210,17 @@ description: Kenneth Buchunju is an independent full-stack engineer and designer
 
     <div class="now-grid">
       <article class="now-card">
-        <span>Building</span>
+        <div class="now-card-top"><span class="now-icon">{% include icons.html name="code" %}</span><span>Building</span></div>
         <h3>A data engine &amp; a small OS</h3>
         <p>Lock-free structures, custom allocators, and a didactic 32-bit kernel, one interrupt at a time.</p>
       </article>
       <article class="now-card">
-        <span>Studying</span>
+        <div class="now-card-top"><span class="now-icon">{% include icons.html name="terminal" %}</span><span>Studying</span></div>
         <h3>The edges of the stack</h3>
         <p>eBPF tracing, io_uring, and the parts of the JVM that only reveal themselves under load.</p>
       </article>
       <article class="now-card">
-        <span>Writing</span>
+        <div class="now-card-top"><span class="now-icon">{% include icons.html name="pen" %}</span><span>Writing</span></div>
         <h3>Notes from the workbench</h3>
         <p>A journal on systems, backend architecture, and the craft of shipping software that lasts.</p>
       </article>

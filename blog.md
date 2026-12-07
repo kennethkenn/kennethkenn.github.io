@@ -58,6 +58,7 @@ description: Notes on systems, backend architecture, performance, and the craft 
           <a href="{{ post.url | relative_url }}" class="stretched-link" aria-label="{{ post.title }}"></a>
           <div class="blog-card-content">
             <div class="post-meta">
+              <span class="post-glyph" aria-hidden="true">{% include icons.html name="doc" %}</span>
               {{ post.date | date: "%b %-d, %Y" }}
             </div>
             <div>

@@ -6,9 +6,9 @@ A portfolio and journal built with Jekyll, designed as a working terminal: graph
 
 - **Terminal design system** - JetBrains Mono for display, navigation, metadata, and code; General Sans for long-form reading. All fonts are self-hosted from `assets/fonts`.
 - **Dark by default, light when asked** - a graphite "phosphor" palette with a daylight-paper alternative, persisted in `localStorage`.
-- **Context-adapted navigation** - fixed bottom tabs below 768px, a horizontal top bar on tablets, and a left rail at 1024px and up.
-- **Home folio** - terminal hero, numbered work records, services with deliverables, process, engagement formats, and FAQ.
-- **Project archive** - live search styled as a `grep` command, with compact image rows.
+- **Context-adapted navigation** - fixed bottom tabs below 768px, a horizontal top bar on tablets, and a left rail at 1024px and up. Icons reinforce the mobile and tablet tabs.
+- **Visual home folio** - a terminal hero with a build preview, image-led work cards, an icon service grid, short process steps, engagement cards, and a collapsible FAQ.
+- **Project archive** - live search styled as a `grep` command, with image cards and compact tech tags.
 - **Journal** - sticky topic filters and a live result count without a reload.
 - **Contact** - the form comes first on mobile, with async feedback, honeypot spam protection, and one-click email copying.
 - **Article layout** - mono headings, a readable prose measure, styled tables and blockquotes, and copy buttons on code blocks.
@@ -71,6 +71,7 @@ kennethkenn.github.io/
 │   ├── _home.scss        # Hero, work records, services, process, engagements, FAQ, CTA
 │   ├── _pages.scss       # Work archive, journal, about, contact, 404
 │   ├── _post.scss        # Article typography and code blocks
+│   ├── _visual.scss      # Image cards, icon grids, and compact visual modules
 │   └── _desktop.scss     # Larger desktop reading scale and label legibility
 ├── _data/
 │   ├── projects.yml
