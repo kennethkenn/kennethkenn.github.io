@@ -35,9 +35,9 @@ description: Kenneth Buchunju - independent full-stack engineer and designer bui
 
       <div class="hero-visual">
         <figure class="hero-shot hero-shot--primary">
-          <img src="{{ '/assets/images/projects/personal-finance-tracker.webp' | relative_url }}"
-            alt="Personal finance dashboard with income, spending, and savings goals" decoding="async">
-          <figcaption><span>01</span> Finance dashboard</figcaption>
+          <img src="{{ '/assets/images/projects/algorithm-visualizer.webp' | relative_url }}"
+            alt="Visualizing Algorithms" decoding="async">
+          <figcaption><span>01</span> Algorithm Visualizer</figcaption>
         </figure>
         <figure class="hero-shot hero-shot--secondary">
           <img src="{{ '/assets/images/projects/enterprise-inventory-system.webp' | relative_url }}"
