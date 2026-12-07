@@ -5,33 +5,27 @@ description: Start a project with Kenneth Buchunju. Share what you're building a
 ---
 
 <section class="contact-section">
-  <header class="page-hero">
-    <div class="container page-hero-inner">
+  <header class="page-hero contact-hero">
+    <div class="container contact-hero-inner">
       <div class="page-hero-main">
+        <p class="contact-kicker">contact</p>
         <h1 class="display">Tell me what you're building.</h1>
-        <p class="hero-tagline">A rough idea is enough. Send a short note about the product, the timeline, and where you're stuck. I'll reply within two working days.</p>
-        <dl class="page-hero-meta">
-          <div>
-            <dt>Availability</dt>
-            <dd>Open for projects</dd>
-          </div>
-          <div>
-            <dt>Reply</dt>
-            <dd>Within 48 hours</dd>
-          </div>
-          <div>
-            <dt>Location</dt>
-            <dd>Remote, worldwide</dd>
-          </div>
-        </dl>
+        <p class="hero-tagline">A rough idea is enough. Share the product, the timeline, and where you're stuck. I'll reply within two working days.</p>
+      </div>
+      <div class="contact-hero-badge">
+        <span class="contact-hero-status"><span class="status-dot" aria-hidden="true"></span>Open for projects</span>
+        <span class="contact-hero-note">Remote · reply within 48 hours</span>
       </div>
     </div>
   </header>
 
   <div class="container contact-layout">
-    <div class="contact-form-container">
+    <div class="contact-form-container contact-form-panel">
       <div class="form-head">
-        <h2>Project brief</h2>
+        <div class="form-head-main">
+          <span class="form-eyebrow">project brief</span>
+          <h2>Start the conversation</h2>
+        </div>
         <span class="form-ref">response &lt; 48h</span>
       </div>
 
@@ -68,50 +62,85 @@ description: Start a project with Kenneth Buchunju. Share what you're building a
       </form>
     </div>
 
-    <aside class="contact-aside">
+    <aside class="contact-panel">
+      <p class="contact-panel-label">direct</p>
+
       <a class="contact-email" href="mailto:{{ site.email }}">
         <span class="contact-email-icon" aria-hidden="true">{% include icons.html name="mail" %}</span>
         <span>{{ site.email | split: "@" | first }}@<wbr>{{ site.email | split: "@" | last }}</span>
       </a>
+
       <button type="button" class="copy-email" data-copy-email data-email="{{ site.email }}">
         <span class="copy-email-icon" aria-hidden="true">{% include icons.html name="copy" %}</span>
         <span data-copy-label>Copy address</span>
       </button>
 
-      <ul class="contact-links">
-        <li>
-          <a href="https://github.com/kennethkenn" rel="me noopener" target="_blank">
-            <span class="contact-link-icon" aria-hidden="true">{% include icons.html name="github" %}</span>
-            <span>GitHub</span>
-            <span class="contact-link-arrow" aria-hidden="true">↗</span>
-          </a>
-        </li>
-        <li>
-          <a href="https://linkedin.com/in/kenneth-buchunju" rel="me noopener" target="_blank">
-            <span class="contact-link-icon" aria-hidden="true">{% include icons.html name="linkedin" %}</span>
-            <span>LinkedIn</span>
-            <span class="contact-link-arrow" aria-hidden="true">↗</span>
-          </a>
-        </li>
-        <li>
-          <a href="{{ '/feed.xml' | relative_url }}">
-            <span class="contact-link-icon" aria-hidden="true">{% include icons.html name="rss" %}</span>
-            <span>RSS feed</span>
-            <span class="contact-link-arrow" aria-hidden="true">↗</span>
-          </a>
-        </li>
-      </ul>
+      <dl class="contact-facts">
+        <div>
+          <dt><span class="contact-fact-icon" aria-hidden="true">{% include icons.html name="clock" %}</span>Reply</dt>
+          <dd>Within 48 hours</dd>
+        </div>
+        <div>
+          <dt><span class="contact-fact-icon" aria-hidden="true">{% include icons.html name="pin" %}</span>Based</dt>
+          <dd>Remote, worldwide</dd>
+        </div>
+      </dl>
 
-      <div class="contact-prep">
-        <h3>Helpful to include</h3>
-        <ul>
-          <li>The outcome you're after</li>
-          <li>Any timeline or budget range</li>
-          <li>Links to the current product, if there is one</li>
+      <div class="contact-links-block">
+        <p class="contact-links-head">elsewhere</p>
+        <ul class="contact-links contact-links--grid">
+          <li>
+            <a href="https://github.com/kennethkenn" rel="me noopener" target="_blank">
+              <span class="contact-link-icon" aria-hidden="true">{% include icons.html name="github" %}</span>
+              <span>GitHub</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://linkedin.com/in/kenneth-buchunju" rel="me noopener" target="_blank">
+              <span class="contact-link-icon" aria-hidden="true">{% include icons.html name="linkedin" %}</span>
+              <span>LinkedIn</span>
+            </a>
+          </li>
+          <li>
+            <a href="{{ '/feed.xml' | relative_url }}">
+              <span class="contact-link-icon" aria-hidden="true">{% include icons.html name="rss" %}</span>
+              <span>RSS</span>
+            </a>
+          </li>
         </ul>
       </div>
-
-      <p class="contact-note">Nothing here is a commitment. The first call is a chance to compare notes and decide whether I'm the right fit.</p>
     </aside>
+  </div>
+
+  <div class="container contact-extras">
+    <section class="contact-prep-panel" aria-labelledby="contact-prep-title">
+      <div class="contact-prep-head">
+        <span class="contact-prep-icon" aria-hidden="true">{% include icons.html name="check" %}</span>
+        <div>
+          <h2 id="contact-prep-title">Helpful to include</h2>
+          <p>Not required, but it helps me reply with something useful.</p>
+        </div>
+      </div>
+
+      <ul class="contact-prep-grid">
+        <li>
+          <span>01</span>
+          <strong>The outcome</strong>
+          <p>What should be different when this is done?</p>
+        </li>
+        <li>
+          <span>02</span>
+          <strong>Timeline or budget</strong>
+          <p>Any constraints, even a rough range.</p>
+        </li>
+        <li>
+          <span>03</span>
+          <strong>Current product</strong>
+          <p>A link or repo, if there is one.</p>
+        </li>
+      </ul>
+    </section>
+
+    <p class="contact-note">Nothing here is a commitment. The first call is a chance to compare notes and decide whether I'm the right fit.</p>
   </div>
 </section>
