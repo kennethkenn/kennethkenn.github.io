@@ -37,11 +37,7 @@ description: Kenneth Buchunju - independent full-stack engineer and designer bui
             alt="Visualizing Algorithms" decoding="async">
           <figcaption><span>01</span> Algorithm Visualizer</figcaption>
         </figure>
-        <figure class="hero-shot hero-shot--secondary">
-          <img src="{{ '/assets/images/projects/enterprise-inventory-system.webp' | relative_url }}"
-            alt="Enterprise inventory dashboard with stock levels and a live activity feed" loading="lazy" decoding="async">
-          <figcaption><span>02</span> Inventory platform</figcaption>
-        </figure>
+        
         <p class="hero-visual-note"><span class="status-dot" aria-hidden="true"></span>selected builds / 2025-26</p>
       </div>
 
