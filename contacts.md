@@ -78,11 +78,6 @@ description: Start a project with Kenneth Buchunju. Share what you're building a
         <span data-copy-label>Copy address</span>
       </button>
 
-      <div class="contact-availability">
-        <span class="status-dot" aria-hidden="true"></span>
-        Available for select projects
-      </div>
-
       <ul class="contact-links">
         <li>
           <a href="https://github.com/kennethkenn" rel="me noopener" target="_blank">
