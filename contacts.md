@@ -6,15 +6,11 @@ description: Start a project with Kenneth Buchunju. Share what you're building a
 
 <section class="contact-section">
   <header class="page-hero contact-hero">
-    <div class="container contact-hero-inner">
+    <div class="container page-hero-inner">
       <div class="page-hero-main">
         <p class="contact-kicker">contact</p>
         <h1 class="display">Tell me what you're building.</h1>
-        <p class="hero-tagline">A rough idea is enough. Share the product, the timeline, and where you're stuck. I'll reply within two working days.</p>
-      </div>
-      <div class="contact-hero-badge">
-        <span class="contact-hero-status"><span class="status-dot" aria-hidden="true"></span>Open for projects</span>
-        <span class="contact-hero-note">Remote · reply within 48 hours</span>
+        <p class="hero-tagline">A rough idea is enough. A few lines about the product and the problem is plenty.</p>
       </div>
     </div>
   </header>
@@ -26,7 +22,6 @@ description: Start a project with Kenneth Buchunju. Share what you're building a
           <span class="form-eyebrow">project brief</span>
           <h2>Start the conversation</h2>
         </div>
-        <span class="form-ref">response &lt; 48h</span>
       </div>
 
       <form action="https://formspree.io/f/mbdlnwzw" method="POST">
@@ -76,6 +71,10 @@ description: Start a project with Kenneth Buchunju. Share what you're building a
       </button>
 
       <dl class="contact-facts">
+        <div>
+          <dt><span class="contact-fact-icon" aria-hidden="true"><span class="status-dot"></span></span>Availability</dt>
+          <dd>Open for projects</dd>
+        </div>
         <div>
           <dt><span class="contact-fact-icon" aria-hidden="true">{% include icons.html name="clock" %}</span>Reply</dt>
           <dd>Within 48 hours</dd>

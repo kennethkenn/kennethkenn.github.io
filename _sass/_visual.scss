@@ -995,19 +995,6 @@
   padding-block: clamp(2rem, 5vw, 3.25rem);
 }
 
-.contact-hero-inner {
-  display: grid;
-  gap: 1.5rem;
-}
-
-@media (min-width: 900px) {
-  .contact-hero-inner {
-    grid-template-columns: minmax(0, 1fr) auto;
-    align-items: end;
-    gap: 3rem;
-  }
-}
-
 .contact-kicker {
   margin: 0 0 0.7rem;
   font-family: var(--font-mono);
@@ -1024,34 +1011,6 @@
 
 .contact-hero .display {
   max-width: 20ch;
-}
-
-.contact-hero-badge {
-  display: grid;
-  gap: 0.35rem;
-  min-width: 220px;
-  padding: 0.85rem 1rem;
-  border: 1px solid var(--line-strong);
-  background: var(--panel);
-}
-
-.contact-hero-status {
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-  font-family: var(--font-mono);
-  font-size: 0.6rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--ink);
-}
-
-.contact-hero-note {
-  font-family: var(--font-mono);
-  font-size: 0.55rem;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  color: var(--muted);
 }
 
 .contact-layout {
@@ -1115,7 +1074,7 @@
 
 .contact-panel .contact-email {
   margin-top: 1rem;
-  font-size: clamp(0.85rem, calc(0.65rem + 0.9vw), 1.15rem);
+  font-size: clamp(0.82rem, calc(0.65rem + 0.5vw), 1rem);
   line-height: 1.35;
 }
 
@@ -1294,11 +1253,6 @@
   content: none;
 }
 
-.contact-form-panel .form-ref {
-  padding-top: 0.1rem;
-  white-space: nowrap;
-}
-
 .contact-form-panel .form-group input,
 .contact-form-panel .form-group textarea {
   background: var(--bg);
@@ -1416,7 +1370,7 @@
 
 @media (min-width: 900px) {
   .contact-prep-panel {
-    grid-template-columns: minmax(220px, 0.7fr) minmax(0, 1.3fr);
+    grid-template-columns: minmax(240px, 0.65fr) minmax(0, 1.35fr);
     align-items: start;
     gap: 2rem;
     padding-top: 1.5rem;
