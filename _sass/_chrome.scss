@@ -648,7 +648,7 @@ header#site-header {
 
 @media (min-width: 900px) {
   .footer-top {
-    grid-template-columns: minmax(0, 1.5fr) minmax(0, 0.65fr) minmax(0, 0.65fr) minmax(0, 1fr);
+    grid-template-columns: minmax(0, 1.5fr) minmax(0, 0.65fr) minmax(0, 0.65fr) minmax(0, 1.2fr);
     gap: 2rem;
   }
 

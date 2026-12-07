@@ -10,7 +10,7 @@ description: Start a project with Kenneth Buchunju. Share what you're building a
       <div class="page-hero-main">
         <p class="contact-kicker">contact</p>
         <h1 class="display">Tell me what you're building.</h1>
-        <p class="hero-tagline">A rough idea is enough. A few lines about the product and the problem is plenty.</p>
+        <p class="hero-tagline">A rough idea is enough. I'll help you shape the rest.</p>
       </div>
     </div>
   </header>

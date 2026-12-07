@@ -1119,7 +1119,7 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 1rem;
+  gap: 0.5rem;
   padding: 0.55rem 0;
   border-bottom: 1px solid var(--line);
 }
@@ -1149,7 +1149,7 @@
 .contact-facts dd {
   margin: 0;
   font-family: var(--font-mono);
-  font-size: 0.66rem;
+  font-size: 0.62rem;
   line-height: 1.4;
   text-align: right;
   color: var(--ink);
