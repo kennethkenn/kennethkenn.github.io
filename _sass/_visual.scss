@@ -985,6 +985,21 @@
   width: auto;
 }
 
+.now-grid {
+  gap: 1rem;
+  border-top: 0;
+}
+
+.now-card {
+  padding: 1rem 1.15rem;
+  border: 1px solid var(--line);
+}
+
+.now-card:last-child {
+  padding-right: 1.15rem;
+  border-right: 1px solid var(--line);
+}
+
 .now-card-top {
   display: flex;
   align-items: center;
@@ -1038,17 +1053,6 @@
   .now-grid {
     grid-template-columns: minmax(0, 1fr);
   }
-
-  .now-card {
-    padding: 1rem 0;
-    border-right: 0;
-    border-bottom: 1px solid var(--line);
-  }
-
-  .now-card:last-child {
-    padding-right: 0;
-    border-bottom: 0;
-  }
 }
 
 @media (min-width: 900px) {
@@ -1077,9 +1081,6 @@
       'title copy';
     column-gap: 2rem;
     align-items: start;
-    border-top: 1px solid var(--line);
-    border-right: 0;
-    padding-right: 0;
   }
 
   .now-card:nth-child(3) .now-card-top {
