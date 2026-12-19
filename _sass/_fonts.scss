@@ -1,36 +1,20 @@
 // ==========================================================================
 // The Mint Coder - webfonts
-// General Sans carries body copy. JetBrains Mono is the interface: headings,
-// navigation, labels, metadata, and code.
+// Schibsted Grotesk carries body copy. Spline Sans Mono is the interface:
+// headings, navigation, labels, metadata, and code.
 // ==========================================================================
 
 @font-face {
-  font-family: 'General Sans';
-  src: url('../fonts/general-sans-400.woff2') format('woff2');
-  font-weight: 400;
+  font-family: 'Schibsted Grotesk';
+  src: url('../fonts/schibsted-grotesk-var.woff2') format('woff2');
+  font-weight: 400 700;
   font-style: normal;
   font-display: swap;
 }
 
 @font-face {
-  font-family: 'General Sans';
-  src: url('../fonts/general-sans-500.woff2') format('woff2');
-  font-weight: 500;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'General Sans';
-  src: url('../fonts/general-sans-600.woff2') format('woff2');
-  font-weight: 600;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'JetBrains Mono';
-  src: url('../fonts/jetbrains-mono-var.woff2') format('woff2');
+  font-family: 'Spline Sans Mono';
+  src: url('../fonts/spline-sans-mono-var.woff2') format('woff2');
   font-weight: 400 700;
   font-style: normal;
   font-display: swap;
