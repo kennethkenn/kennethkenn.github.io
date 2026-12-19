@@ -4,10 +4,16 @@ All webfonts are self-hosted in this folder and declared in `_sass/_fonts.scss`.
 
 | File | Family | Source | License |
 | --- | --- | --- | --- |
-| `schibsted-grotesk-var.woff2` | Schibsted Grotesk (variable) | [Google Fonts](https://fonts.google.com/specimen/Schibsted+Grotesk) | SIL Open Font License 1.1 |
-| `spline-sans-mono-var.woff2` | Spline Sans Mono (variable) | [Google Fonts](https://fonts.google.com/specimen/Spline+Sans+Mono) | SIL Open Font License 1.1 |
+| `general-sans-400.woff2`, `general-sans-500.woff2`, `general-sans-600.woff2` | General Sans | [Fontshare](https://www.fontshare.com/fonts/general-sans) (Indian Type Foundry) | ITF Free Font License - free for personal and commercial use |
+| `jetbrains-mono-var.woff2` | JetBrains Mono | [JetBrains Mono](https://www.jetbrains.com/lp/mono/) | SIL Open Font License 1.1 |
 
-Both families are distributed under the SIL Open Font License, Version 1.1:
-<https://openfontlicense.org>
+License details:
+
+- ITF Free Font License: <https://www.fontshare.com/licenses/itf-ffl>
+- SIL Open Font License 1.1: <https://openfontlicense.org>
+
+JetBrains Mono is Copyright 2020 The JetBrains Mono Project Authors
+(<https://github.com/JetBrains/JetBrainsMono>), licensed under the SIL Open Font
+License, Version 1.1.
 
 Do not remove or rename these files without updating `_sass/_fonts.scss`.

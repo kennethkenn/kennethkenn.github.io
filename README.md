@@ -4,7 +4,7 @@ A portfolio and journal built with Jekyll, designed as a working terminal: graph
 
 ## Features
 
-- **Terminal design system** - Spline Sans Mono for display, navigation, metadata, and code; Schibsted Grotesk for long-form reading. All fonts are self-hosted from `assets/fonts`.
+- **Terminal design system** - JetBrains Mono for display, navigation, metadata, and code; General Sans for long-form reading. All fonts are self-hosted from `assets/fonts`.
 - **Dark by default, light when asked** - a graphite "phosphor" palette with a daylight-paper alternative, persisted in `localStorage`.
 - **Context-adapted navigation** - fixed bottom tabs below 768px, a horizontal top bar on tablets, and a left rail at 1024px and up. Icons reinforce the mobile and tablet tabs.
 - **Visual home folio** - a terminal hero with a build preview, image-led work cards, an icon service grid, short process steps, engagement cards, and a collapsible FAQ.
@@ -37,9 +37,9 @@ The light theme is a daylight terminal, not a separate design. Both themes share
 
 ### Typography
 
-- **Display, interface, metadata** - Spline Sans Mono (OFL)
-- **Long-form body copy** - Schibsted Grotesk (OFL)
-- **Code** - Spline Sans Mono
+- **Display, interface, metadata** - JetBrains Mono (OFL)
+- **Long-form body copy** - General Sans (Fontshare)
+- **Code** - JetBrains Mono
 
 Fonts are self-hosted as `woff2` in `assets/fonts` and declared in `_sass/_fonts.scss`, so there are no third-party font requests at runtime.
 
