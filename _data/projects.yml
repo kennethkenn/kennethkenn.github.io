@@ -1,3 +1,10 @@
+- title: Masomo School System
+  description: Masomo is a full-stack Next.js application for schools that want a focused, practical administration workspace. Access is restricted by staff role, while enabled modules and assigned classes or subjects keep everyday workflows organized.
+  tech: Next.js, React, TypeScript, Prisma, PostgreSQL
+  github: https://github.com/kennethkenn/Masomo
+  demo: #
+  image: /assets/images/projects/masomo.png
+
 - title: Markdown Blog Engine
   description: A file-based blog engine that parses Markdown with front-matter metadata, renders syntax-highlighted code blocks and builds a static site with Tailwind CSS.
   tech: Next.js, Gray-matter, Tailwind CSS
